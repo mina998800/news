@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>في لحظة | الخبر في لحظة</title>
+<meta name="description" content="في لحظة: موقع أخبار عربي يجمع آخر أخبار مصر والعالم لحظة بلحظة، مع بث مباشر للقنوات الإخبارية وكروت مشاركة مميزة.">
+<meta property="og:title" content="في لحظة | الخبر في لحظة">
+<meta property="og:description" content="آخر أخبار مصر والعالم لحظة بلحظة">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ====== انترو ====== -->
+<div id="intro" class="intro" hidden>
+  <div class="intro-stage">
+    <video id="introVideo" src="assets/media/intro.mp4" playsinline muted autoplay preload="auto"></video>
+    <div id="tickerCover" class="intro-ticker-cover" hidden>
+      <span class="tick-label">عاجل</span>
+      <div class="tick-track"><div class="tick-move" id="introTickText">الخبر في لحظة • تغطية مستمرة من مصر والعالم • الخبر في لحظة • تغطية مستمرة من مصر والعالم • الخبر في لحظة • تغطية مستمرة من مصر والعالم • الخبر في لحظة • تغطية مستمرة من مصر والعالم • </div></div>
+    </div>
+    <div id="titleCover" class="intro-title-cover" hidden>
+      <div class="itc-logo">في لحظة</div>
+      <div class="itc-rule"></div>
+      <div class="itc-slogan">الخبر في لحظة</div>
+    </div>
+  </div>
+  <div class="intro-actions">
+    <button id="introSound" class="intro-btn" title="تشغيل الصوت">🔇 الصوت</button>
+    <button id="introSkip" class="intro-btn">تخطي ←</button>
+  </div>
+</div>
+
+<!-- ====== شريط عاجل ====== -->
+<div class="breaking-bar" id="breakingBar">
+  <span class="breaking-label">عاجل</span>
+  <div class="breaking-track"><div class="breaking-move" id="breakingMove"></div></div>
+</div>
+
+<!-- ====== الهيدر ====== -->
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="#" id="brandHome">
+      <span class="brand-mark">⚡</span>
+      <span class="brand-name">في <b>لحظة</b></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#" data-view="home" class="nav-link active">الرئيسية</a>
+      <a href="#" data-view="live" class="nav-link">📡 بث مباشر</a>
+      <a href="#" data-view="saved" class="nav-link">🔖 المحفوظات</a>
+      <a href="#" data-view="subscribe" class="nav-link">✉️ اشترك</a>
+    </nav>
+    <div class="header-tools">
+      <input type="search" id="searchInput" class="search-input" placeholder="ابحث في الأخبار…">
+      <button id="themeToggle" class="icon-btn" title="الوضع الليلي/النهاري">🌙</button>
+      <button id="menuToggle" class="icon-btn menu-btn" title="القائمة">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ====== الرئيسية ====== -->
+  <section id="view-home">
+    <div class="filters-row">
+      <div class="cat-pills" id="catPills"></div>
+      <button class="src-picker-btn" id="srcPickerBtn">⚙️ اختر مصادرك</button>
+    </div>
+    <div class="src-picker" id="srcPicker" hidden>
+      <p class="src-picker-hint">اختار المصادر اللي تحب تتابعها، وتفضيلك بيتحفظ على جهازك:</p>
+      <div class="src-chips" id="srcChips"></div>
+    </div>
+
+    <div id="heroArea"></div>
+    <div class="section-title"><h2>آخر الأخبار</h2><span class="last-updated" id="lastUpdated"></span></div>
+    <div id="newsGrid" class="news-grid"></div>
+    <div id="emptyState" class="empty-state" hidden>لا توجد أخبار مطابقة حاليًا. جرّب مصادر أو أقسام أخرى.</div>
+  </section>
+
+  <!-- ====== بث مباشر ====== -->
+  <section id="view-live" hidden>
+    <div class="section-title"><h2>📡 بث مباشر</h2></div>
+    <p class="live-note">بنعرض القنوات اللي بتسمح بالتضمين. لو قناة ما فتحتش، زر «على يوتيوب» هياخدك للبث على قناتهم مباشرة.</p>
+    <div class="live-tabs" id="liveTabs"></div>
+    <div class="live-player-wrap">
+      <div class="live-player" id="livePlayer"></div>
+      <div class="live-meta" id="liveMeta"></div>
+    </div>
+  </section>
+
+  <!-- ====== المحفوظات ====== -->
+  <section id="view-saved" hidden>
+    <div class="section-title"><h2>🔖 أخبارك المحفوظة</h2></div>
+    <div id="savedGrid" class="news-grid"></div>
+    <div id="savedEmpty" class="empty-state" hidden>لسه ما حفظتش أخبار. دوس 🔖 على أي خبر عشان ترجعله بعدين.</div>
+  </section>
+
+  <!-- ====== اشتراك بالبريد ====== -->
+  <section id="view-subscribe" hidden>
+    <div class="subscribe-card">
+      <h2>✉️ الأخبار على بريدك</h2>
+      <p>اشترك ويوصلك ملخص بأهم الأخبار أول بأول على إيميلك. مجانًا وتقدر تلغي في أي وقت.</p>
+      <form id="subscribeForm" class="subscribe-form">
+        <input type="email" id="subEmail" required placeholder="بريدك الإلكتروني" dir="ltr">
+        <button type="submit" class="btn-gold">اشترك الآن</button>
+      </form>
+      <p class="subscribe-note" id="subNote"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-brand">في <b>لحظة</b> <span class="footer-slogan">الخبر في لحظة</span></div>
+    <p class="footer-note">أخبار مصر والعالم من مصادر مختارة، بتتحدث تلقائيًا على مدار الساعة.</p>
+  </div>
+</footer>
+
+<!-- ====== كارت المشاركة ====== -->
+<div id="shareModal" class="modal" hidden>
+  <div class="modal-box">
+    <button class="modal-close" id="shareClose">✕</button>
+    <h3>كارت المشاركة</h3>
+    <canvas id="shareCanvas" width="1200" height="630"></canvas>
+    <div class="modal-actions">
+      <button id="shareNative" class="btn-gold">📤 مشاركة</button>
+      <button id="shareDownload" class="btn-ghost">⬇️ تحميل الصورة</button>
+      <button id="shareCopy" class="btn-ghost">🔗 نسخ الرابط</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

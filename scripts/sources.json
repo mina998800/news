@@ -1,0 +1,10 @@
+[
+  { "name": "بي بي سي عربي",       "url": "https://feeds.bbci.co.uk/arabic/rss.xml",                     "category": "العالم" },
+  { "name": "الجزيرة",             "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", "category": "العالم" },
+  { "name": "المصري اليوم",        "url": "https://www.almasryalyoum.com/rss/rssfeeds?sectionid=0",     "category": "مصر" },
+  { "name": "سكاي نيوز عربية",      "url": "https://www.skynewsarabia.com/rss",                           "category": "العالم" },
+  { "name": "جوجل نيوز مصر",        "url": "https://news.google.com/rss?hl=ar&gl=EG&ceid=EG:ar",          "category": "مصر" },
+  { "name": "جوجل نيوز اقتصاد",     "url": "https://news.google.com/rss/search?q=اقتصاد+مصر&hl=ar&gl=EG&ceid=EG:ar",  "category": "اقتصاد" },
+  { "name": "جوجل نيوز رياضة",      "url": "https://news.google.com/rss/search?q=رياضة&hl=ar&gl=EG&ceid=EG:ar",       "category": "رياضة" },
+  { "name": "جوجل نيوز تكنولوجيا",  "url": "https://news.google.com/rss/search?q=تكنولوجيا&hl=ar&gl=EG&ceid=EG:ar",   "category": "تكنولوجيا" }
+]
