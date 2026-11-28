@@ -337,6 +337,7 @@ loadNews().then(() => {
   const h = location.hash.replace("#", "");
   if (["live", "saved", "subscribe"].includes(h)) switchView(h);
   if (new URLSearchParams(location.search).has("sharetest") && items[0]) openShare(items[0]);
+  if (new URLSearchParams(location.search).has("picker")) $("#srcPicker").hidden = false;
 });
 setInterval(loadNews, (CFG.refreshMinutes || 15) * 60000);
 })();
