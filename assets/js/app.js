@@ -18,6 +18,7 @@ let query = "";
 let hiddenSources = new Set(store.get("fl_hidden_sources", []));
 let saved = store.get("fl_saved", {});
 let lastSeenId = store.get("fl_last_seen", "");
+let liveMap = {};
 
 /* ---------- أدوات ---------- */
 function hash(str) {
@@ -78,6 +79,7 @@ async function loadNews() {
   try {
     const r = await fetch(CFG.newsDataUrl + "?t=" + Date.now());
     const data = await r.json();
+    liveMap = data.live || {};
     items = (data.items || []).map((it) => ({ ...it, id: hash(it.link || it.title) }));
     sources = [...new Set(items.map((i) => i.source))];
     $("#lastUpdated").textContent = data.updated ? "آخر تحديث: " + timeAgo(Date.parse(data.updated)) : "";
@@ -196,12 +198,18 @@ function setupLive() {
   function show(i) {
     const c = CFG.liveChannels[i];
     $$(".live-tab").forEach((t, j) => t.classList.toggle("active", j === i));
-    $("#livePlayer").innerHTML =
-      `<iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=${c.channelId}&autoplay=0&rel=0"
-        title="بث مباشر ${esc(c.name)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-    $("#liveMeta").innerHTML =
-      `<b>📡 ${esc(c.name)} — بث مباشر</b>
-       <a class="yt-link" href="https://www.youtube.com/channel/${c.channelId}/live" target="_blank" rel="noopener">شاهد على يوتيوب ↗</a>`;
+    const yt = `<a class="yt-link" href="https://www.youtube.com/channel/${c.channelId}/live" target="_blank" rel="noopener">شاهد على يوتيوب ↗</a>`;
+    const entry = liveMap[c.channelId];
+    if (entry && entry.videoId) {
+      $("#livePlayer").innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/${entry.videoId}?rel=0"
+          title="بث مباشر ${esc(c.name)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      $("#liveMeta").innerHTML = `<b>📡 ${esc(c.name)} — بث مباشر</b> ${yt}`;
+    } else {
+      $("#livePlayer").innerHTML =
+        `<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#9db4cc;font-weight:700;text-align:center;padding:20px">البث المباشر لقناة ${esc(c.name)} متوقف حاليًا.<br>تقدر تتابعه من زر يوتيوب لو رجع.</div>`;
+      $("#liveMeta").innerHTML = `<b>📡 ${esc(c.name)} — غير متاح حاليًا</b> ${yt}`;
+    }
   }
   tabs.addEventListener("click", (e) => { const b = e.target.closest(".live-tab"); if (b) show(+b.dataset.i); });
   show(0);

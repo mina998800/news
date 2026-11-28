@@ -2,7 +2,7 @@
 """في لحظة — جلب الأخبار من مصادر RSS وتوليد data/news.json
 يعمل بمكتبات بايثون القياسية فقط، ويشغّله GitHub Actions كل 30 دقيقة.
 """
-import json, re, sys, html, os
+import json, re, sys, html, os, subprocess
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit, urlunsplit, quote
@@ -91,6 +91,63 @@ def fetch_feed(src):
         })
     return out
 
+LIVE_CHANNELS = [
+    ("الجزيرة", "UCfiwzLy-8yKzIbsmZTzxDgw"),
+    ("العربية", "UCahpxixMCwoANAftn6IxkTg"),
+    ("سكاي نيوز عربية", "UCIJXOvggjKtCagMfxvcCzAA"),
+    ("الحدث", "UCrj5BGAhtWxDfqbza9T9hqA"),
+    ("الجزيرة مباشر", "UCCv1Pd24oPErw5S7zJWltnQ"),
+]
+
+def ensure_ytdlp():
+    try:
+        import yt_dlp  # noqa
+        return True
+    except ImportError:
+        try:
+            subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "--user", "yt-dlp"],
+                           timeout=180, capture_output=True)
+            import yt_dlp  # noqa
+            return True
+        except Exception:
+            return False
+
+def resolve_live_ids(old_live):
+    """يحدد فيديو البث المباشر الحالي لكل قناة عبر yt-dlp.
+    حتى لو يوتيوب حجب بيانات الفيديو (bot wall)، الـ ID بيظهر في رسالة الخطأ.
+    عند الفشل الكامل نحتفظ بالـ ID السابق."""
+    live = {}
+    if not ensure_ytdlp():
+        print("[live] yt-dlp غير متاح، الاحتفاظ بالمعرفات السابقة", file=sys.stderr)
+        return old_live
+    for name, ch in LIVE_CHANNELS:
+        vid = None
+        try:
+            p = subprocess.run(
+                [sys.executable, "-m", "yt_dlp", "--no-plugin-dirs", "--no-warnings",
+                 "--get-id", "--get-title", "--socket-timeout", "25",
+                 f"https://www.youtube.com/channel/{ch}/live"],
+                timeout=90, capture_output=True, text=True)
+            lines = [l.strip() for l in p.stdout.splitlines() if l.strip()]
+            for l in lines:
+                if re.fullmatch(r"[a-zA-Z0-9_-]{11}", l):
+                    vid = l
+            if not vid:
+                m = re.search(r"\[youtube\]\s+([a-zA-Z0-9_-]{11})\s*:", p.stderr or "")
+                if m:
+                    vid = m.group(1)
+        except Exception as e:
+            print(f"[live] {name}: {e}", file=sys.stderr)
+        if vid:
+            live[ch] = {"name": name, "videoId": vid}
+            print(f"[live] {name}: {vid}")
+        elif ch in old_live:
+            live[ch] = old_live[ch]
+            print(f"[live] {name}: فشل التحديد، الاحتفاظ بـ {old_live[ch].get('videoId')}")
+        else:
+            print(f"[live] {name}: لا يوجد بث حاليًا", file=sys.stderr)
+    return live
+
 def main():
     with open(SOURCES, encoding="utf-8") as f:
         sources = json.load(f)
@@ -127,9 +184,17 @@ def main():
         if len(uniq) >= MAX_ITEMS:
             break
 
+    old_live = {}
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            old_live = json.load(f).get("live", {})
+    except Exception:
+        pass
+    live = resolve_live_ids(old_live)
+
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": uniq},
+        json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": uniq, "live": live},
                   f, ensure_ascii=False, indent=1)
     print(f"تم توليد {OUT}: {len(uniq)} خبر")
 
