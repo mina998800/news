@@ -1,13 +1,202 @@
 {
- "updated": "2026-12-18T10:39:04.512724+00:00",
+ "updated": "2026-12-18T11:34:11.516749+00:00",
  "items": [
   {
-   "title": "انطلاق النسخة 11 من ماراثون زايد الخيري بالشيخ زايد بجوائز 20 مليون جنيه - اليوم السابع",
-   "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNdzJrQngxbGpGWXhsU01IWHZGbTdRT2tFQ3ZjY05lN0RlVWJyamtLY1pKSEUyQjFsVXY5Q1BOZFNsQnFSOVZCMFgzaWNlVHVyQ0VqblJQVGlIOHVHV1Z1ODh3UTZLQ0x6cEN1eVRzdURGU2tyMVlpQVNhZnpfR3lyQnMwUFZGeE5NWnVjNWN4cGNZTURTVU05SkJuUm9CQktFZWFaTnFpelZ0VThVODNnVVpjUVFHa2h5R2pIdERvNEFoQjBicVFfM1hDbWlicjE3NXRoLXFyZzROa21FM09uYTd2SG9hNE9PdFhrRS1YTFRCRXkyVXRNYTVTdE1TRHFsR1Z0OGlHeTRKOTJNZjNOSUtpRlhRLVptTEtkZW9xZnZTRV9BX3ZzblFOT3hrbW1rSms0a080bUZfZHBFaXpxYVJQMmVPMWt3NllrcEhZWDFWb3ctM0ZzMGphMXY3SlYzYkF3aVFKcDRfOXRSdFVDeVNOb0xjVXU2WkRYMFFVYTJZSVBXemc0T01XUndZLWxldkdjWkZnQnNNbC1mempIMnVNbGlUTVk4SjFBM2NYQXhVcEUyVDBDSm9aSXBjV28xRG9nRHM2bU5yMjFpaTk4T19TRXNYcWZJUEhUTjZQdEtJUdIB3ANBVV95cUxQTHJ1bVNjdDZQNDlFRUlTc254R25xWmJOX2Z3YjIyTDNvOEpaVVNJSG5pSS1lalU1XzBYbGtuZTJsaG9wRlI4M19UaDhCS2pvM1UzbTl1QnN4Zk03ZVRRc2lsNTRTY0JFLXo0a2VSUUVHWjU3a2x0NjlwT3hjbnJuRzE2V3R0Snl0SUl3YkRCUEktRUctNTBEMnU4ZzFleUQxMWExVG5uVi1UdURwRml4NjBraDlZM2E0VjlBYTRxMUVuQ2Vjd3I4bnl2RG03TnJoSEdtU3VINU1vNEMxTmlEOFRiODZRRDRDSDQ2bEpuMFRyM0RrZGZtMi1aRFlnSmpocmlOOUEwZ3k3YTF3UENaLVFzSzBUT3JWMFFkaFNPRl9SZFBoV05VQVRYcmI4VVA2YUotZm1odWJUZWk1bFBuWjRsdlZSMFJqX2pwc1J3MmVSd29qVHNTcElyQnFwTlhKYkotNS1DRG5Vc2ZIU0Mxc3BwX2U5c3YyWGYtYUtQNWo4OGxjM25YaHRaTFdWeXEyR3hRcWplU1V1VHZMOWwtUk9wckp6czcwQTB0T3UwLTU1TjI0SDQ4TjJQNU9aTUJfYS1VR0FUQk1tZjhBYmQtMUlqV0Y5cE9LVnFQTA?oc=5",
+   "title": "وزير الدولة للإنتاج الحربي يوجه بتكثيف جهود توطين تكنولوجيا صناعة الطلمبات - اليوم السابع",
+   "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNZ3JZUGMtTWs4VVctb0pJVHYyS3Y1U21OdTlXaUI4eEc2cVNoTVBhb3JGUXY3bjIzQUxZMDgyMHRwSm16bWNidFAxc21OWUpNTXROVUEwRnZqRUF0QklPcnBoRVhrNkdhX0d1dTFLMU9Qdjd3ZXFBY3NON1lOWVhTRkpTc1BNbkhLaTlYcVluai1TbG5iSnR5VW5pU3RiVXFLUDY4WWUwcnVGTHZrcEdNUEUwYlgtUmc4dk1remY2OGtwcnpEWFgwUlY0cGVzQUJKalU2d3BTbm54Q2ZnOUt4NFZnOW95NjY3VGJBNERmMDJIV2o1NkFVbjhjRXBIbzB4bGRUOE5KY2VIRGRncVg4Y19oUURyN244S25KZFVZVVZQOVZkWWhYWTlSNEVpZmdsVVNNaWIwemZab25LdjdyelI2a0phUGxmZG5nNVlIR3Rjakd0eFR2bDlTZUlITWZGaks4SnhCb29PQlVSd19mbXdPY3pkVEZZM2JFSTgwRTd0QlB6WGpKQTZ5VWoxMEVBT2xhbFdlY0dkMTZabGtLbVZVSTROV0RGN2JNS0s5b0J0Y1d2dFVLc0V2dWJtbklaZ2lTdEVTM2c3TFNkU1F4ZWVIcTJmNU9VSkRzb3RqUTFDZEUtanpIaDFhQW8zUjZ1bGxhS0pSVGVvZVN3RXBRYms3aXVCX2pKQjBkbGJlck1zeHpkNXhLNG9VdHAyaWk1SDJWelZaONIBogRBVV95cUxOTHMwMmRkcF9SVmhEaVFYbEp0aVR6V0I3alFhZ01UOHhNcGU0aEJIeGI1Wmt6R1dFVFVsUlhSRk82aFRHX2E2RVV6UUhwdVIwMDJkUFVVMERoNnVsY0xuV2RENTFOMl9mMDhha2ZaMzYyaHJKRHJFREVSc0V2T0NVYXBOdGh0YUc0TmpWQldHRnZaWUVfZkRtM3JLOV8wTFpPYUpPTmlkMVhsMVc2X2ppNnBTU3hoVlltWTVtSHlNd1Z3YWpNSF91NUdBbFg3VlB0c1V1aml3SE1fZS1NYUNZWXNNV3Z3anhDZDhOd2NFNjFjd2VHQVo5WE9ZX0VnYkdRbzlrVDI3QlJvbTdwTzZ0V2cxMlZYVG1WRlQwdlEzVS1RcXNMVmpIYzNNeHdsOWlRNzFLN3RuUy1IT2JjSUVNRGR1cEE1QmtBeFIzT0htY2V6SlI3dnd6Nld1UGFBcXFhVXdUdHlUaWowVjhVdFZNSTZjeXlMdnZ6QnFrVnJ6X1VWZGlHRUJFRENKQXpzRVBjYmhZRlBaR25IUTFvVDczWHpMNkpiMFFXTlZscXI4aWxmYk9aOEZxNUxJaXRWMVljUk9US2x4SWZFbzVzc0lLOHNxVXo2SUU4ejFwQ0l2aG5DbnhvM0JWRnFJbGZzaS04dllwekloQkJBTmNwRzRrbXFXTUE2Umh2NzQ4MWlIcFBTZHZOTF9hM19SaURiaFFMSGc?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797593340000,
+   "summary": "وزير الدولة للإنتاج الحربي يوجه بتكثيف جهود توطين تكنولوجيا صناعة الطلمبات اليوم السابع",
+   "image": null
+  },
+  {
+   "title": "لحماية عمال التوصيل.. نيويورك تتحدى أمازون بقانون \"تاريخي\"",
+   "link": "https://www.skynewsarabia.com/varieties/1912189-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D8%AA%D8%AD%D8%AF%D9%89-%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797593222000,
+   "summary": "أقر مجلس مدينة نيويورك، الخميس، مشروع قانون يفرض ضوابط أكثر صرامة على قطاع توصيل الطرود، رغم المعارضة الشديدة من شركة أمازون وتهديداتها بإغلاق مستودعاتها في المدينة، في خطوة تمثل مكسبا سياسيا لرئيس البلدية زهران ممداني.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912188/95/53/1-1912188.jpg"
+  },
+  {
+   "title": "\"تناولت العقاقير مع برشلونة\".. أراوخو يكشف معاناته النفسية قبل الرحيل إلى ليفربول - الجزيرة نت",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQk5EMXVtZXpIMk1HdWtySGpJMWdHVlJjQUFnb2JNSzJ0eEZINTRjVi1ldWFyaGlpZWNBQlZxZW81LWhjUDlzQmtZRzAtbjgxSVl6WXFCVjVaLXhBcjlEMUw3RjNUQ09Md1ZpdXVwcFhTSjcyZm5WbEt3eEV0WVhHWEFCcEdwNzZYTnk3MDUzRWR0TF84dXp4YXp1aDJfV2plRU9xME1jaGppcUhRRnpERmd5VF9EOGlLa25MQ3JpTGlwWDdWbjJwVHNVTnI4TXVUR1lUTjJhUFdzTlJ4Nkw2VVlqSERyczVlOXdFRkk5aFlxdkU4LUZvVkRMT0pyRjJuQll1UmlMeWZvNHVRUGpFOVVScjg5WTYtN01FNDNtSUVCc2l3MmRqUUxYZUhHNmUtM2Z1c3I5WjMzeEFBWkg3WmJ0OA?oc=5",
    "source": "جوجل نيوز رياضة",
    "category": "رياضة",
-   "published": 1797590040000,
-   "summary": "انطلاق النسخة 11 من ماراثون زايد الخيري بالشيخ زايد بجوائز 20 مليون جنيه اليوم السابع",
+   "published": 1797593189000,
+   "summary": "\"تناولت العقاقير مع برشلونة\".. أراوخو يكشف معاناته النفسية قبل الرحيل إلى ليفربول الجزيرة نت",
+   "image": null
+  },
+  {
+   "title": "بـ411 مليار دولار.. اليابان تعيد رسم استراتيجيتها الدفاعية",
+   "link": "https://www.skynewsarabia.com/world/1912192-%D8%A8411-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A9",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797593140000,
+   "summary": "أقرت اليابان، الجمعة، تعديلات جذرية على استراتيجيتها للأمن القومي، تتضمن زيادة كبيرة في الإنفاق الدفاعي وتعزيز قدراتها على خوض نزاعات طويلة الأمد، في خطوة قالت الحكومة إنها تنطلق من \"شعور قوي بالأزمة\"، وسط تصاعد التوترات الإقليمية.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911393/95/53/1-1911393.JPG"
+  },
+  {
+   "title": "كيف تصل التكنولوجيا الأميركية إلى بكين؟",
+   "link": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797592807000,
+   "summary": "كشفت تحقيقات أميركية عن اتساع نطاق عمليات تهريب رقائق الذكاء الاصطناعي المتطورة من شركة إنفيديا إلى الصين، رغم القيود المفروضة على تصدير هذه التكنولوجيا، عبر شبكة تجارية معقدة تمر في معظمها بدول جنوب شرق آسيا، وتحولت إلى نشاط يدر مليارات الدولارات.",
+   "image": "https://images.skynewsarabia.com/images/v1/2023/03/24/1607626/95/53/1-1607626.jpg"
+  },
+  {
+   "title": "وزير الإنتاج الحربي: نستهدف رفع نسب التصنيع المحلي إلى 100% - البوابة نيوز",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EM3JHVEpKWjZJRHFxbUZGZnRVVXVibDhJX3lqbWZJbnl5cFZNUGFqNXJ2UmdOcElxQldsSW1uMUx6N2pJcnppaERVV1Q?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797592260000,
+   "summary": "وزير الإنتاج الحربي: نستهدف رفع نسب التصنيع المحلي إلى 100% البوابة نيوز",
+   "image": null
+  },
+  {
+   "title": "روسيا تبقي على سعر الفائدة دون تغيير عند 14%",
+   "link": "https://www.skynewsarabia.com/business/1912186-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%A8%D9%82%D9%8A-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-14",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797592224000,
+   "summary": "أبقى البنك المركزي الروسي، الجمعة، على سعر الفائدة الرئيسي دون تغيير عند 14 بالمئة، بعد أن تجاوز التضخم الهدف المحدد للعام بأكمله، مدفوعا بهجمات الطائرات المسيرة الأوكرانية على مصافي التكرير وارتفاع الإنفاق العسكري عن المستويات المخطط لها.",
+   "image": "https://images.skynewsarabia.com/images/v1/2023/12/03/1674912/95/53/1-1674912.jpg"
+  },
+  {
+   "title": "قانون جديد يفتح الباب أمام كشف المزيد من أسرار إبستين",
+   "link": "https://www.skynewsarabia.com/world/1912176-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797592178000,
+   "summary": "قد يكشف قانون جديد يلزم وزارة العدل الأميركية بالإفراج عن مزيد من الملفات المتعلقة بجيفري إبستين، عن مقابلات إضافية أجراها مكتب التحقيقات الفيدرالي، ومراسلات داخلية، ووثائق مرتبطة بتحقيقات حكومية أخرى بشأن رجل الأعمال الراحل المدان بجرائم جنسية بحق قاصرين.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912175/95/53/1-1912175.JPG"
+  },
+  {
+   "title": "بخطة أمنية وعسكرية.. أوروبا تختبر فرص العودة إلى الساحل",
+   "link": "https://www.skynewsarabia.com/world/1912144-%D8%A8%D8%AE%D8%B7%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797591937000,
+   "summary": "أعلن مجلس الاتحاد الأوروبي إنشاء مهمة مدنية وعسكرية في منطقة الساحل، تبدأ بموريتانيا وتشاد، لدعم مؤسسات الأمن والدفاع ومواجهة الإرهاب والجريمة المنظمة والهجرة غير النظامية، في خطوة تفتح نقاشا بشأن حدود العودة الأوروبية إلى منطقة تغيرت فيها موازين الشراكة والنف",
+   "image": "https://images.skynewsarabia.com/images/v2/2026/11/12/1904414/95/53/1-1904414.jpg"
+  },
+  {
+   "title": "القومي للاتصالات: «الوادي الجديد يبتكر» يستهدف تحويل أفكار الشباب إلى حلول - اليوم السابع",
+   "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxORmJaZ3ZoczdHMkJCUjh2V3VfN1BvTGVCdEprU3hpVHBNem10bFFNMEg4Q2JqX3VlQmdWemFFM21uY19HU2NTNHNmRDN6S01wX3FxeG9NclRVRVhZeXc2eEVEUDNFWk1MZzdqUVFtUTlpYlhfMEMtZDg1VktSWnRYVjREaVplMWg2ZGxtbkdLZ3pOZ3hIY29vbE44bnd5WXBhLUJzaUdBN3ZscGNWVEJ4QnlTUnZkQVd5d2lJcFFCWndmRXdnT09OdnZFTnBnMzYyMWhTZnlHNUZJRTJzckFQa0xpcEpucUtXTWJRV05CV0o1ODhZN1Mzck9MQkpHOWVRaGJURWM5YWwtX1NNa2FhcTF3Q1NBSmZIbVpYNXZUeVMyUDJOa0FtU2JIc0N0MlRkN0hMOHAyeVY1dXE0Z2xUWmthdW1yM1RiS1lNUnFnelJ2b0ZFTnVjSE1ELUxhdk1jM2tYSFgwRUZ4TUVNSDBKY2VqVUVNd0dzMV80X3dJbmdPeVRCZUxJb1VQOHlYZ1pzczFVUFBwbjc3a1lSSWNCbnBERXZVLWxBcWVNYmVwTEpvMDlSSEpNWkFwZUwxWnhpY1pmaTlscG1DMkYzaE5FbTgzWTZSWnJwMkFuT2F0MHNBeUZLS3c4UE5NMGx2ODlUQk1IYjBiY3dwTkt3em82V0VfMGlfb0l1M3h2ekVLVTZHYnV2TTNQQmJwMnRZaHlVX1djajM0dGJqQU80RURXa1JKOHQ0NzFNVmIxX1pKd9IBugRBVV95cUxQTzRsUE9hSTN1OHQ3SnRWNEI4LU1BM0VLU1FnQ01FS3c3TXVwT3g4SWpqbEtKOU9VcDF0MHBRWWl2aWxyc2l6OFVMdkxDcUJNeVd4WUdONml1VjFCWFhhaWt6alhvVm41SkV3dGdGUnB3b09lQ1o2WlYzQjRYV2pkUkJfNFYxOThNNDhhWWF1OXpUNmpvS0VWSUFLbGNUcnZrSkFQT3lEejdac2FVbnRhM296NjhNUkFQdkNoQjVDbUtoX3R5MHhOQ3R0TUdteEM5eFFpaE82UG05Ulo0V2RMTGhtSEpESTJJSnRpWnhnUkoyZ1pET0QzcjJyY284UG9lbjlzdkRNZW9mLVZoM1lQV3dYeGNUREh2MkZkRzVzTTVOZWxNU2RLMHpKa3dSd3lzZjNnLUFnUFFidUpVY2ZmRmc1VTRkRzZlQmlVOFFqdGY3SmlDVW8tWVNtVVdPVFpHdmFZTXhvYWdJcTg0cHNKWkw4QmFfZktlREM4UTgzenZUd2h0RVR3SDdRM3NpLVRxUmhqTXR5aDdteGtIVjFUWUE1X2otYUxqWW53Y1k3LUZhWklvdmdSU2sxb1VOcU92cnJ5c1c5dnc3RXFDaVVzaHhtWkFJZlVoRjlfSXktSG54UVR1Y2MwcUwtZzlSXzU0VTRvdFJjaHhUSFZzWFdteVZhMUFMVjVUS0NuLVRNeDljdnhqNzFFemxraFAwcDFZZ2pyS1gwV3hqSVd4VzNNQnFfSUZKX2NhclE?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797591600000,
+   "summary": "القومي للاتصالات: «الوادي الجديد يبتكر» يستهدف تحويل أفكار الشباب إلى حلول اليوم السابع",
+   "image": null
+  },
+  {
+   "title": "فيديو.. مباراة بالدوري الجورجي تنتهي بمشاجرة جماعية - سكاي نيوز عربية",
+   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOS2VmZkRaRWo5QnVLNFFOcGN2a3hfT25qNDI2N2IxOWIxX3hyS1A1N0hVY2NOYS1nQms1TmRzUlBNMzdfaVYtSlFMQUwwa0FrdWpKZHdweGFocjAxNGQ3N0RuTUwzeGpPWTJISFJnY1V1Sm9IZlVMaXBDQTBoUC1ybUtqQndlMURheDhoME01NjFkN3I0NWtRWlc5U2ZiR2w2bVljRDhRVDc2cllYUjFFY0V6ckUxdnZESWlyVW9mcnloZDZtMUVlaHUwbHVxLUhKLVB2dzlOM2NfNW51N3ZUcVViNzNLR1hTRG5rb1RBREVTdlZzY0FMTTJXX2hycnJsVFN3VlVlb3hNRFNwM3dwRnVlSWtGWTNrbzFrRmtDR0c5dHVjWl9KVVM5WWY4RVV2Ym5qbURocDBNTXo5cFEyWDVZZ3lQUU9iWG1iblVESEg5SmwyQU52OTRlRENVRHZLYUVULWg1cUhLbmszNVhOWW9OYjJSaFdoNTFxazlzc0ZuYVROWFBIN3g5U1g2dDBHejZNcmlpUzhxdUJzMHZfczk3UlZITU10WlFNTkJjajgxTnhvcFo00gG8A0FVX3lxTE12Z3BxSlNWUnhHRXJCM2NqOTNPdGdUTGpqb2JMWXNSMk8yNDJEUzB2WWNBTTEyZVgxQVo4dklzb1REVFl1a2d5RnlkQzk5V2FISUR0NTRsd2VFZjZOZ2tJWWhXVUFlQW8zTWtJUWxPX2czRUFuOFNzeUVBUU1jbWpvM2U2U0xibUtvWnNBTDV5ME1RbE5HVHl3OFRxOHlYNWs2NXk5U0c1dGpJcENMbmY0cGlicTRVOU94R0x0TnJTQ0lzZDlOVmZlTVNDU05uSS1ndzl3bFU4WDBmNnQ0X1ctcXNjUHRHNDl0Qm5iLVducWtEaklkQjRpR2V6TGNDRHNkTFhPejJtdUlBaG5MeVdlNWpxeGItdi03RGduMFlFR1ZkYmZ1RDhRdEtiN2tvbW02ODFhTTV5N19ESzJUQ2VjTExMV0tHOG5pSDZRTjNQb01qR3ZWMGQ2SU5kMC1LaW9wVUlaN0FYdWxuaUdiTW1mTkNxTU9SeERiMEk1NF9iQXZjLV9MUk9vZHIwalFRc3B1S3prU3FfakpqbzlSMHo1WXJtdElKc0RjelU4ODRTVlE1dTh5Q0IxRWs4UA?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797591402000,
+   "summary": "فيديو.. مباراة بالدوري الجورجي تنتهي بمشاجرة جماعية سكاي نيوز عربية",
+   "image": null
+  },
+  {
+   "title": "فيديو.. مباراة بالدوري الجورجي تنتهي بمشاجرة جماعية",
+   "link": "https://www.skynewsarabia.com/sport/1912151-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D8%B1%D8%AC%D9%8A-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D9%85%D8%B4%D8%A7%D8%AC%D8%B1%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797591364000,
+   "summary": "شهد موسم كرة القدم لعام 2026 في جورجيا \"ختاما ساخنا\" بملحق الصعود إلى دوري الدرجة الثانية، حيث شهدت مباراة فريقي أوديشي وغونيو مشاجرة بين اللاعبين وأفراد الجهاز الفني والجماهير.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912150/95/53/1-1912150.jpg"
+  },
+  {
+   "title": "ما هو التوقيت المثالي لتناول المكملات الفذائية؟",
+   "link": "https://www.skynewsarabia.com/technology/1912154-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D9%84%D9%8A-%D9%84%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D9%83%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797591217000,
+   "summary": "إذا كنت تتناول مجموعة من المكملات الغذائية يوميا، فقد تميل إلى تناولها جميعا دفعة واحدة. ورغم أن هذه الطريقة مريحة، فإن لكل مكمل خصائص مختلفة، ويختلف التوقيت المثالي لتناوله بحسب نوعه.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912152/95/53/1-1912152.png"
+  },
+  {
+   "title": "هل أصبح ترامب \"عدو نفسه\"؟ - الغارديان",
+   "link": "https://www.bbc.com/arabic/articles/cm3rgg5lv319o?at_medium=RSS&at_campaign=rss",
+   "source": "بي بي سي عربي",
+   "category": "العالم",
+   "published": 1797591065000,
+   "summary": "في جولة الصحف اليوم: مقال في الغارديان يعلّق على قرار الفيتو الذي اتخذه الرئيس الأمريكي حيال مشروع قانون بشأن ملفات إبستين، وفي الواشنطن بوست ترقب داخل الحزب الديمقراطي لنهج الحكومة الإسرائيلية الجديدة، وأخيراً في الوول ستريت جورنال الطفرة في الذكاء الاصطناعي ",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10bb/live/e7611ae0-fac8-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "بعد اكتمال انسحاب كتائب حزب الله.. الزيدي في جرف الصخر",
+   "link": "https://www.skynewsarabia.com/middle-east/1912182-%D8%A7%D9%83%D8%AA%D9%85%D8%A7%D9%84-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797591046000,
+   "summary": "وصل رئيس الوزراء العراقي علي الزيدي، الجمعة، إلى منطقة جرف الصخر بمحافظة بابل، عقب اكتمال انسحاب مقاتلي كتائب حزب الله منها وتسلم القوات العراقية كامل المسؤولية الأمنية فيها، في خطوة مهمة ضمن مساعي الحكومة لحصر السلاح بيد الدولة.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912191/95/53/1-1912191.png"
+  },
+  {
+   "title": "جرف الصخر.. شهادات حصرية بعد 12 عاما من النزوح",
+   "link": "https://www.skynewsarabia.com/middle-east/1912171-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AD%D8%B5%D8%B1%D9%8A%D8%A9-12-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797590921000,
+   "summary": "رصدت سكاي نيوز عربية، في لقاءات حصرية مع مواطنين عراقيين في منطقة جرف الصخر بمحافظة بابل، حالة من الفرح عقب انتشار القوات الأمنية العراقية وانسحاب مقاتلي كتائب حزب الله، وسط آمال بإنهاء سنوات النزوح والعودة إلى المنازل والأراضي وتعويض المتضررين.",
+   "image": "https://media.skynewsarabia.com/vod/1912166/1912166_480.mp4"
+  },
+  {
+   "title": "غارات إسرائيلية وتفجير كبير في مناطق جنوبي لبنان",
+   "link": "https://www.skynewsarabia.com/middle-east/1912181-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D9%83%D8%A8%D9%8A%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797590852000,
+   "summary": "شن الطيران الحربي الإسرائيلي، صباح الجمعة، سلسلة غارات على عدد من المناطق جنوبي لبنان، فيما نفذت القوات الإسرائيلية تفجيرا كبيرا في بلدة الطيري.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912180/95/53/1-1912180.jpg"
+  },
+  {
+   "title": "بعد رصد الهبوط الأرضي في مصر.. تحرك حكومي عاجل",
+   "link": "https://www.skynewsarabia.com/varieties/1912167-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%B1%D9%83-%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%B9%D8%A7%D8%AC%D9%84",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797590805000,
+   "summary": "وجه وزير الموارد المائية والري المصري، هاني سويلم، باتخاذ إجراءات عاجلة لمراجعة منظومة استخدام المياه الجوفية بقرية الصحوة بمنطقة غرب الموهوب في مركز الداخلة بمحافظة الوادي الجديد، على خلفية رصد ظاهرة هبوط أرضي بالمنطقة.",
+   "image": "https://images.skynewsarabia.com/images/v2/2026/12/16/1911690/95/53/1-1911690.jpg"
+  },
+  {
+   "title": "العدل: حصول نزيلين على المرتبتين الثانية والثالثة بجامعة تكنولوجيا المعلومات - موقع كلمة الإخباري",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zUW83ZnRvXzZueXdqaGxHWUVGSFB6Z3ZPWVZNVFF4c3ZlRDIySWxsMl9qcE5CSjJub3pFQnBjLW5QRWFiRW9TVkRyUGstOHJo?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797590612000,
+   "summary": "العدل: حصول نزيلين على المرتبتين الثانية والثالثة بجامعة تكنولوجيا المعلومات موقع كلمة الإخباري",
+   "image": null
+  },
+  {
+   "title": "رياضة القليوبية تشارك بـ800 لاعب في ماراثون زايد الخيري - بوابة دار المعارف",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BNGJOYk5hUlc0Mk1jRnY5S3hxQXE5RGFMZmp5SlFvQU5HUk1NbGpHQmQtRklZeDhDYWQxenJFUTNzLWw3T2dHQldYVG9BblBLQnc?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797590443000,
+   "summary": "رياضة القليوبية تشارك بـ800 لاعب في ماراثون زايد الخيري بوابة دار المعارف",
+   "image": null
+  },
+  {
+   "title": "الإمارات تفكك شبكة دولية للاتجار بالمخدرات وغسل الأموال",
+   "link": "https://www.skynewsarabia.com/middle-east/1912179-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%81%D9%83%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%BA%D8%B3%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84",
+   "source": "سكاي نيوز عربية",
+   "category": "العالم",
+   "published": 1797590395000,
+   "summary": "أعلن الجهاز الوطني لمكافحة المخدرات في الإمارات، بإشراف النيابة العامة الاتحادية، تفكيك شبكة إجرامية عابرة للحدود تضم 39 متهما من جنسيات مختلفة، والتحفظ على أموال وأصول تقدر قيمتها بنحو 90 مليون درهم.",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912178/95/53/1-1912178.jpg"
+  },
+  {
+   "title": "الأسطورة هنري يكشف سر جسده المنحوت في الـ49 - العربية",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQSjBNTndseVZoX2R5Tkp6NTczNjl2R2NpYkpYRzNldV9JMXV3RTlIaXMtck1tNmJVWHh5elBmR1hWb3B3cG9fdXRfWTNNSG43cXZwMEFjM0JRM2JEY0dZaHF6NEtxRGZfcjFxdDBtakM2SlQ0RWhMcE1peERaaGdXcFNzSmpTSVlLN1U4TlVmamFGZnhBUk9velBYZjRtRVlmRm5XVmQ3RkpCc2JvMDhJTTd2eXZxN0FXU3BIVmt4QzdtMGFCNVNwMmVpMDBzWUdVMUlSVU9YRlZUSmltS3ZoMkRNbk55bU1KUHJXUURRNVpwTGhlNWtPc0JBMHdnOURnZzJhTE5XSUlvazA5d2lBa21LQVpyejBMdGJVRmVuSkJfRXBLRmFFb3lReTR3cTBTQ09DYVduOXVxTUtfV2l3ZWl6MVNNNjhrcU1fOVZZRTk5Y3gxSzRrS193NDZ4dTYwcllpdzNUTVo2clRwNEYtQWhn0gH3AkFVX3lxTE9EVHRQVjVvN3d5NEw3cGIwY2RUWHg3cDFtVXRBNEI0MWVkWXYwZV9mRUNxc29NWjdhbUlxY1dCZkNZWXlhY2pSMEkwWkptQ1Q2M0dTcUM2TTBhQ1Y2NkNRVHZFb2VNVnZDdkJBOWg4bTduZ1ZkZG1UN0lIRHNhNWdQaWZ6VW5FZ2xCNVJPbFJpdGN4NDdrRzRqUFZQV01iVEFnLUlCLVBiZnJxZXhyZjBDRE9SOXY1MDYyc1h3ZWVsZFNkbEM4MGotZHlZYUdHVG50LWQ3TUhrbDRxMWJvdTc4ck5vVk8zdHE0cmxjaVBlZGE5aVowVEk5RDF4OWpFT3NoOVg2aXRJLTZsb3pTWFZONWs2SzJhRDR4QjBPeFdIWHowUlNjeXBuQXh1XzA1cmowamhFcEdyQ3Bsb29SakEtTzR2YVg4WmQ1NUhVMDFkbXV1TGF1WGtKVERYUUNPMkhDN0hXNkljTVhTdGpORGxTc1RXWVJRMA?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797589980000,
+   "summary": "الأسطورة هنري يكشف سر جسده المنحوت في الـ49 العربية",
    "image": null
   },
   {
@@ -18,6 +207,24 @@
    "published": 1797589892000,
    "summary": "شنت أوكرانيا، الجمعة، هجوما جديدا على جسر القرم، ما أدى إلى تعليق حركة المرور عليه، بعد تعرضه لسلسلة من الهجمات خلال الشهر الماضي.",
    "image": "https://images.skynewsarabia.com/images/v1/2023/07/17/1637931/95/53/1-1637931.jpg"
+  },
+  {
+   "title": "العدل تعلن تحقيق نزيلان المرتبتين الثانية والثالثة على دفعتهما بجامعة تكنولوجيا المعلومات - وكالة الانباء العراقية (واع)",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYcC05LWlsR0JKbElIb1ZBMHlQLVRjMmNQS1JOX3FoNUZZNDR5S1NtUzR2cUtwWnNZLWJkc1hSYzFOaGF4MTlSY1NablI?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797589717000,
+   "summary": "العدل تعلن تحقيق نزيلان المرتبتين الثانية والثالثة على دفعتهما بجامعة تكنولوجيا المعلومات وكالة الانباء العراقية (واع)",
+   "image": null
+  },
+  {
+   "title": "بلا أصدقاء أو حسابات.. كيف يتيح NextStranger تبادل رسائل مجهولة مع غرباء حول العالم؟ - العربية",
+   "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPME5KS25acWcyWENyRkZ3ZHM4aTJnQURQN0VxaG1wZ21XZFNfdktUb0psZTZqaXdfbVJwVkNGYUFiZDNmZjY5bldjWXJud2pqcndZb0Y1b0tVOF9HbWM2bF9VM1pWb0dJMW0xa3AwTHd3RGVZRWZDSTVBbllpOFo3Q1B3UHFwT000TVJnMVE5MDVEOFFvOXBYaTRrZFVXT2lHUXJNSTFqVk9PcF9tRWowUUR1V01uWVlpakhrNVZTZTducHcxMmFfZTRPelkxRXp4Z2FCTlAyczJ4LTFVS2ladVh2WERma3FYd1oyal9ObWFtdzAyeXZaX0E4X3RHX2tISEJ3TWZYNjVZNW1rX1cyX2doMGdsWnRubUc5NEZnOEJtWXVoZUZBaHJENTJZeFYyZ0hwMW1aamJpcGFDcmhYbzR1NTVjeEVtT0xKRndUSWVPOFU4WkdHbk5uNTRWOXZXamdBeVJDZDl4Q2JjOFBoVWgtU2V0NTNkZU95NkhlZFdXU2dKY2VnclNOdF94VGYxWXN3d0FPLWhLcHFQM3ItRHJxWEZPME4xWFVDQ3M3cjdxUTNEQnpWUm5HRTRHakxsZy1XdUk1dEg1UUc0Ui1PaW9vWHQ4U1Rwdlg0Zzh5WTBIMzJwcGdIUVpKWW43bHZlRkFYZUdWazZzZkxGZWFBMHdUcm9WR29hZDQtcU5KUm5GdE9Ic0Mzbko0dWR1aUJFZDAydXdoLU11MFpMRTZZeG10MDQ1ZlEzdnJVMkNkOFgxQnBoQmFROHhOclRMOVMwWW9qc0xR0gHbBEFVX3lxTE41ZDZFUzNPbFhDNVVaRTZTVTk5ZFN2SlBESHI1TnloZDBkaVdDYzh6Rno4NFJwRUdPNU5Zakh3d0F5bVh1TjRXTnp3QndOYWtLWW5saXUzendPcUgxbDZtV1NVd004VUZRRnF2cVc0MzMyQ0tyYVlKSUVSUUpBZUlHMXluY2JNQUFZcUw2aG1adEZiYjJlSVdmNkVHaTl0OVVNMjdtV05PN0lvN05tb05kc0hYNmhVbWJ2anhZWTlUaWI5LWlEdDNpb1FGU0tnMTFiYWpFSG1Ld1J3XzVHX3lQMW9mQ0h5YXhsOFpsM01RZ0M5blhfZUxJZHB6T1NVLVg1WVQ1SlpCQzlhTTRnYWNmN29YVW1TRmJScF9sMHhpQUptcVZrS3VpOWg0Ulh2MWV3YXozTGJ2dUZnWkVDVnRJS0FrS2l4SnBpNEtYbjFCcHdPV3ZJUm0xd0JiYldndmIzb3F5ZmZpblFBeVhEdXB1cGF2VWNpSW9xakQ5Rm5WZ0RQdGNxY3MwMzY5b2RTZXVIZzhhT1AzWGRfWTBBLWg1MXpORjQ3bFBZdkN3YlpJN0JkTkhhZk51Y0E2R2pUb3JtUlNIdTN3LWFMRkZCVnEzek5xQzZLSTNHMDJHWDFLSjYtS1lmV09zWDNQM0xEcFlKTlZFNDdTN2lnTThtRWZwd2RIQ1c1NVB2Q3hsWnRzSHFWV3NsdTFybk0yOElVbjlYQ25LeWt3WGJpZjMxcEUzclVRallVakhvZEtTUkVKX29ldWg4d2RYamZ2a19BLUhYS080X21VQkctUQ?oc=5",
+   "source": "جوجل نيوز تكنولوجيا",
+   "category": "تكنولوجيا",
+   "published": 1797589680000,
+   "summary": "بلا أصدقاء أو حسابات.. كيف يتيح NextStranger تبادل رسائل مجهولة مع غرباء حول العالم؟ العربية",
+   "image": null
   },
   {
    "title": "بـ25 مليار دولار... شركة تكنولوجيا تُوسّع إستثماراتها في أميركا - Lebanon 24",
@@ -65,12 +272,12 @@
    "image": "https://images.skynewsarabia.com/images/v2/2026/03/27/1860859/95/53/1-1860859.jpg"
   },
   {
-   "title": "800 لاعب ولاعبة من القليوبية يشاركون في ماراثون زايد الخيري بنسخته الـ11 - المصري اليوم",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXM0t0UGtSaTYxMlYweHR2eU9hSEd5OHJjWUstZnQ5a2xFR0NVeHNGV2U2YXF6d1luSVl2dVhyY2pnd242OExRM1B1XzhwemtlRWtnQWRtVVlTM2NVcWZV?oc=5",
+   "title": "القناة الناقلة لمباراة بيراميدز والهلال السودانى فى دورى الأبطال - اليوم السابع",
+   "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxObGp5UzZQWElpTkl6SmxwcFdMX1g5WEJHNnpaUzJDaV9WdTBNWWlsYWdGbkVZUVNCRGg1MEdmMEc2QmhxNFFabFV3VWZ3b21aLU1wVmxjOHhlNW1tTi1jbHV1S1RvRHl6bTlqOFFBY2JuYVA5eGhzeTRjX1dwQVRjcHd5SWNJSjF0eG9CQW5menFrMzZCWlVodGRPTHVHSDQzYmd0NEtQVzcyTVJlZThOcjg3VlVJWGl3M1ZCRFh1bWY3cFIybUJSc0t3cm5PRjEyMmJNdlNKNTlKWFR0QWJxWXpPaFlieTFmbVBhVFV0OHA2cmE1MWQ2aFFTLXpjSExLRkxCYmVpUDdPSVJlV3VnN2ZvU0FsZEpwVm5mbkUwXzhEQ0x4RW8yWWNCY01CUm9wWEpiaXdOSi1FX2ZXaGZsYkZyQ2lYU1lfUXNUU1REZW0yeE96OVZsV1lhQ0wwZkloZk1BMHVxM1ZmSm4yNTUxWjZPRENLZUxlcktJSnVmTV9IdXI4aEwtSk9qQVJaNzZVNlVUS3l4eWEzUXF3MHd0c19SQWpQYkI0RnlDYUU4dTB2d3p2QV8xUTQzZ1hyaVNYeFJrTXFsZGFQTDQ2bk5zS1dKenc2RXN0cVFFZldnOXdwOFlEbVNUUXJrTFd4Wld0WWk3MUY2NHpUVlZzRDFGdUMteVhiT0x5d0NFQUJhM1ZMZXM1Z19fV19TUGtqZ05acFFmWHR30gGgBEFVX3lxTE42ZnNKY1dfTUt4ZGdKVlNQdDNUVU9HVkFycGlQWDRIN2ZVXzJQajFldE0tU1B5WkloQVRONDdOSnJSeERZNGZOUnJ0OGtjTWpuOTdwU3VCNUJkQXkyTnhLZVhMZE44U3VzLTBFcThBMHZ4NmhHVWNMaW9BQkZGdTFrQTZrWjRXV1F0MWRHSnlrbmNwYlJPOUNaaUxnNm0xZ1BYbjRvdHdIX3NCem5zWjBGWkg3cXVNX20zb21ENnZWUS1XZlA3WWdCQTdsaTJpQVlNWjNabU9nYkNPQnNmZ3pCUEc4T1JhTDI2b1BteDE3dXpMRnc0dGw2TTkzdElla0RBLWdPaE5wY0lTbWc2QmtrR1p3YzV1V05nQ2Vpc0JvWEN6bEx4M0tzMmcwRlRtQ193Q0lvSTJNUjhhVUx3SktkVEtwM0N0MDVSdV84T20wTHp6bG44VGcyTTdxdmd3Y0NlV3ZzSk5SdmxwY3VKaXpxLUJlemFPQk1pZC1DUzgyYUxocVpwTGJqcjRKRVJUNUxEenp1MmR3SFJnc3lDNE5hd2xGMWhZNjllTkFBVHhqa09NT0hzUFNOU0NEVTlHRWM3Zl9PWVNHUHNlTlBQZ0pqcmhoS2NEalh6VjNoNWVpanhEMWw5RlNMeFRKRzhHQ2pfMjRGY05INU5TbVQ5U3Y4aFRfbUpjcTVtVXBYTzBFN2ZLMzExMEZaZXBiU3V5OHQ?oc=5",
    "source": "جوجل نيوز رياضة",
    "category": "رياضة",
    "published": 1797588000000,
-   "summary": "800 لاعب ولاعبة من القليوبية يشاركون في ماراثون زايد الخيري بنسخته الـ11 المصري اليوم",
+   "summary": "القناة الناقلة لمباراة بيراميدز والهلال السودانى فى دورى الأبطال اليوم السابع",
    "image": null
   },
   {
@@ -80,6 +287,15 @@
    "category": "رياضة",
    "published": 1797588000000,
    "summary": "لاعب تركي يصلي أمام المنتخب الإسرائيلي خلال بطولة أوروبا للتايكوندو (فيديو) الجزيرة نت",
+   "image": null
+  },
+  {
+   "title": "800 لاعب ولاعبة من القليوبية يشاركون في ماراثون زايد الخيري بنسخته الـ11 - المصري اليوم",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXM0t0UGtSaTYxMlYweHR2eU9hSEd5OHJjWUstZnQ5a2xFR0NVeHNGV2U2YXF6d1luSVl2dVhyY2pnd242OExRM1B1XzhwemtlRWtnQWRtVVlTM2NVcWZV?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797588000000,
+   "summary": "800 لاعب ولاعبة من القليوبية يشاركون في ماراثون زايد الخيري بنسخته الـ11 المصري اليوم",
    "image": null
   },
   {
@@ -137,22 +353,13 @@
    "image": null
   },
   {
-   "title": "رئيس الوزراء البريطاني يكشف عن خطة تتضمن إلغاء مجلس اللوردات واستبداله بمجلس شيوخ منتخب",
+   "title": "رئيس الوزراء البريطاني يكشف عن خطة تتضمن إلغاء مجلس اللوردات واستحداث مجلس شيوخ منتخب",
    "link": "https://www.bbc.com/arabic/articles/cqy4jjw9kmg8o?at_medium=RSS&at_campaign=rss",
    "source": "بي بي سي عربي",
    "category": "العالم",
    "published": 1797586325000,
    "summary": "يقترح آندي بيرنهام إلغاء مجلس اللوردات البريطاني واستبداله بمجلس جديد يمثل مناطق المملكة المتحدة وأقاليمها. وتأتي الخطة ضمن تغيير دستوري واسع، لكنه قد يواجه عقبات سياسية وتشريعية، وتساؤلات بشأن طبيعة المجلس الجديد ودوره مقارنة بالمجلس الحالي.",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a1b/live/8c03b7c0-fa69-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "كيف تؤثر الإعلانات عبر تطبيقات الذكاء الاصطناعي في قرارات الشراء؟ - الشرق الأوسط",
-   "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxNYk9JeERteXBhaGlEQzNzTFRiN0VzcVpKZnBwYWJ6ckUxLTJ5cmZrTDM3NGNYNFhSVmxpRTg2Nmw1Q3gyaHVzbjVmbFNtUjRRc29FZEFkRlBORkUtQUh5RHBERXhYOUdkVW1ENXVwcDZuTkRCVGxTX2hhdWdhMG1fWHBGNFZENmJVUG1Yd08ta2dlZ2FsNmo4TE5IeXFGbnJlbmdpMnF5dFBmcGtwelBsRjdFM1A5My1DOXpRc0s2M1Q1dEZsajR1VTFZUlVJQ245UHJ4cVc0NnF6LVg0d0dfQ1NOVHYtVEpWeWtWVG16TW5XdUIwRWN4bktuUUNEczktRWxmU2FHU1J5a3NQSHZncUxJd0dnclhSREwxM2FYc0FkS2dNTk4ycG1mdDAyS3JQZVczY1hfdk5CY0hwaGdTMTZKUGZIbWpXeWJOSnVLTE5vUHN5c0Nmc1JQSjB0MHdYVHQ5YkZMdnl3YXZmdUNHN016MjNQamt1NEhZVl9qVHRBb3pfUGVJb3FCWnV1cm82VDhlTk9KWEtsMGw4emQtUmQ0cGxQWVpLUFpnaDdveWlFWTdnODJaSWk1dnJ0REUzZmtMOHhYNmQ5TU5EaDZHdXA4RDltNFZKcFhodE1oQW4tcHItRC1LUDdFdWcwX01ya3QyY1lNVGRiUU5GdXhxNk1rM1BJMUFHdDZDMkdxZElFQV90U0ZoVi01bC0wMDRkSUhuRmpRaTk1MlpnZ0xVRnYzUERHdXBQQWlrWmwxdXZfaGU0dU9PSUdhNTdjZlZYRkE1dFNn?oc=5",
-   "source": "جوجل نيوز تكنولوجيا",
-   "category": "تكنولوجيا",
-   "published": 1797586264000,
-   "summary": "كيف تؤثر الإعلانات عبر تطبيقات الذكاء الاصطناعي في قرارات الشراء؟ الشرق الأوسط",
-   "image": null
   },
   {
    "title": "العيناوي يرفع سقف الطموحات: منتخب المغرب يستطيع تكرار إنجاز 2022 - الجزيرة نت",
@@ -183,7 +390,7 @@
   },
   {
    "title": "محافظ إدلب يزيح الستار عن ميوله الكروية ويكشف عن توقعاته لبطل الليغا والأبطال (فيديو) - الجزيرة نت",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOEI1SUMyb0JyUlczbmpLMlctbHpKTmc3SEpQUkdTeUQxM29fanlyM3BmVlZxZGVIMHVOS0d4cG1yUGEyajM3RHNWcGRHdWVNMks5WF9MUzB1UEdOdG14SmU2LVVCTERCS1BlS0tVXzF2OW40QTdBd3p6SVdTV3N3YWVpNkJPY0V1NExwNkJsX3VaVlFLOWFOOXpZWUpsUmhpREEyTWNsQTNtMGhCY0hBMlR3Q1J3cDIwaVZoTW5aTXBmTUUzNEtXVVh1ZEljSzd1VEMzQllHRXZYV0VRQkpBQ2xoamtsTXJybVk0MjZhZktKeWRyeU0wSkRyTXNEWjNQYlkzd3B4dWROZlRTb3JlRE9wbF8zUC1YSThNTHBJVlIzRWI0X2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcUw5dW5FeDVpN3ppTjNwdlZjQ1BycFhXTTR1X3Rnc193OGxCY3VuNWd4V3hqSjVRb0U0VDM1bUJ0aW84RmVkaXpsSGhKYWZwdnRrcDRTbk1NVVR2d3ZmWHVYNmdOYXdESVhEQkFQd3JzQzNteDZjTDRxVXpCek5IckZzZ0ZDcklOdGZQdGJweW9QcTdOY0V2VmxDcmxDZ3ZyUnpnYTEzdWZCNjJUR1FPRk5fTzRudmtRTWhuekU3OWlwVUlrQVIxOC1vQnQ4SVlGLW9tVXBVUU1DUG9ORlh0Z0p3Ry1qWVNJcmRaeWNqMmhaSjZ1NmdPVEhCbVhNLW1QWndxSWlVUjEyeEdiYWY0QTR1MDd0b0dVemRSOWM5TVNHSE1McHcyZjJ4Zlo?oc=5",
    "source": "جوجل نيوز رياضة",
    "category": "رياضة",
    "published": 1797585240000,
@@ -290,6 +497,33 @@
    "image": null
   },
   {
+   "title": "أربعة سيناريوهات تحكم مواجهة إيران للحصار البحري الأمريكي",
+   "link": "https://www.aljazeera.net/video/2026/12/18/%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%aa%d8%ad%d9%83%d9%85-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797582586000,
+   "summary": "أعلن أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي، في 14 ديسمبر/كانون الأول إصدار أول الأوامر للقوات المسلحة لكسر الحصار البحري الأمريكي.",
+   "image": null
+  },
+  {
+   "title": "وحدت الحزبين ضد ترمب.. قضية إبستين تدخل مواجهة جديدة في ساحات القضاء",
+   "link": "https://www.aljazeera.net/politics/2026/12/18/%d9%88%d8%ad%d8%af%d8%aa-%d8%a7%d9%84%d8%ad%d8%b2%d8%a8%d9%8a%d9%86-%d8%b6%d8%af-%d8%aa%d8%b1%d9%85%d8%a8-%d9%82%d8%b6%d9%8a%d8%a9-%d8%a5%d8%a8%d8%b3%d8%aa%d9%8a%d9%86-%d8%aa%d8%af%d8%ae%d9%84?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797582393000,
+   "summary": "في منعطف قانوني وسياسي لافت، تتحرك قضية ملفات جيفري إبستين نحو ساحات القضاء، وسط توافق نادر وحّد الحزبين الجمهوري والديمقراطي لتجاوز فيتو الرئيس ترمب وتصاعد المطالب بكشف الحقائق.",
+   "image": null
+  },
+  {
+   "title": "\"تناولت العقاقير مع برشلونة\".. أراوخو يكشف معاناته النفسية قبل الرحيل إلى ليفربول",
+   "link": "https://www.aljazeera.net/sport/2026/12/18/%d8%aa%d9%86%d8%a7%d9%88%d9%84%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d9%82%d9%8a%d8%b1-%d9%85%d8%b9-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%a3%d8%b1%d8%a7%d9%88%d8%ae%d9%88?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797582389000,
+   "summary": "كشف المدافع الأوروغوياني رونالد أراوخو عن تفاصيل المعاناة النفسية التي مر بها في نهايات فترته مع برشلونة قبل التوجه إلى ليفربول.",
+   "image": null
+  },
+  {
    "title": "جرف الصخر.. حسم ازدواجية السلاح يصطدم بحسابات إيران",
    "link": "https://www.skynewsarabia.com/middle-east/1912100-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%AD%D8%B3%D9%85-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%8A%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
    "source": "سكاي نيوز عربية",
@@ -299,17 +533,26 @@
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912099/95/53/1-1912099.jpeg"
   },
   {
-   "title": "خبيرة تكنولوجيا: الصين تستخدم خلايا دماغية بشرية لتسريع الذكاء الاصطناعي - اليوم السابع",
-   "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxOYnpTdUxYUko2T1RLNUtCX21PemkzXzFTNlA1QURfM3Y2d25oc0N2N29fd2pERVp4VktuSWp1R3NxMGVUUTBNUlp3VUh4RUtsWmV4OWpHdHk3cWNTSERkME1NRWF0Z2phNk8tT1NHZ05QMWF0RDlMMzhyTTd0WDJwaG9RMXdRMThsS1ZscUcyM01Ea0dWSkRsY3RXM085TmdzMmUxZ2NxYUlZNVc0WkRnTnljWVduYlFKY2JJcldLVlB3ajVUWVE0MUdTeUtjd0tFZzJNc0ZRR0JBUmllVGc3d0o1YmRONExqcnZ1Tno5MGZ1NlpNUS1CcXRfRlplVjBjYkwwc01wYm1QX3hBNWx6aHBCVWhZNW4xZUFVcDk1MnFfWVNjQzJId2ZKVFN3aGI0Y0Z2R3VzOC1BMzBwMGl6MUo1SjdrdEo1YVRHV044dmZpRUdOWE9KcTIyNm00cmdWSU5GTHpkUkltc0NQMVFUVmJxN3VQMUhVT0RWYW1QZHN0X0VhYUJmcXhILWNtWW9TT0FBUmVRLVdscG85UzhicGhDczZBdG1FSnFqd3JQNzNFemtZclFmSWlSenpLaTI3VVpXYXFNeERlSWp2V1p4SlF6S3E5LVdCUFNfY0hBLWVDdjRKTkZLSjEySjY1WEJLNzkzb3NoYW12VjdOSlFtY2ZMcFNwbmxWanJIZWhfZFNUYWs0Z0dndW1tbFhFXzZIR3J0U3dkSUJfbVdId1lFdG1jdWhDMm1HXzdwSXIxaWIzWThhRlRJQUZ0UkxhelJRQ25ieVNhRdIB0gRBVV95cUxNTUdFaUN3UVdrNlBkY0VFc3ZGRzh0X05nRXdHaHNmMXJkcFpuMW9KN193WUNnWExaRlhwenEzZW1pdDlSUXBkbnBsa2otV3ltM1hSa2x0Wm5wSU1SNzN1Ql9wWlZVbnlSU083NENwNmh1UGFaa191ZFoxTGpGZmVzdWEzRGlNaVl0TEp3SFh0VHZaZk4wVmpzNnVJM0ZwME9xbUhSUUJYY0tWeWJsWFhHWUFLTFpTRnY5TFZrVGg2Z3RKMUNHTzJBalM5Q1djcVlpUGxQbUJUQkM1T3duS3B5Vm9haXRVTVpMcDJmRjhINnVkLW93TGZ0UEgwM0lzenJ2TFdieE1ITkZWaDlHV2luTlk4UzlmTnljWndsdFYxNTVxZ3hTMmN4a3Z1TGRuNHlkWFd4TGV4dnJadU03YUUyeFp5WVhEUy1RM3ZxUXVIUkpLZ2JneXNYZkJ3cURBd0c5d3V3SU95eWR1b1Y4VXVjcWxBSjhDT1BRSFBnU2lzWkR4VkdoQVZfbDBhWTJIel9VbjR2Q2ZFcF9hcFh6TFBzc2RZaTVhYlRTdHZxMXdxZmxvWTFmNjdpUTNCOFBKeW9iNlVfZmhEazRtbmJlX0RWMmt1anBITDFEQmtyRmNUUnI0V0RvaUg0MU44ajJoRlNINWVRekdqVXZRUHRsVTc5SS1PczNGb2VRU1J2ZjdEMEY0ZFY0SzYxQ29FQWltNnpSLVppMnYwZmtvc0VuSXRodTZRaDB6MWRGTFh0cV8wQzdkYXBDOWo4SHBJWTgwbkROLXc?oc=5",
-   "source": "جوجل نيوز تكنولوجيا",
-   "category": "تكنولوجيا",
-   "published": 1797581880000,
-   "summary": "خبيرة تكنولوجيا: الصين تستخدم خلايا دماغية بشرية لتسريع الذكاء الاصطناعي اليوم السابع",
+   "title": "مراسلون بلا حدود تلوّح بالتصعيد دوليا دفاعا عن صحفيي تونس",
+   "link": "https://www.aljazeera.net/media/2026/12/18/%d9%85%d8%b1%d8%a7%d8%b3%d9%84%d9%88%d9%86-%d8%a8%d9%84%d8%a7-%d8%ad%d8%af%d9%88%d8%af-%d8%aa%d9%84%d9%88%d8%ad-%d8%a8%d8%a7%d9%84%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%af%d9%88%d9%84%d9%8a%d8%a7?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797582079000,
+   "summary": "يقول مدير مراسلون بلا حدود إن التغييرات التشريعية بعد 2011 لم تحقق وعود تعزيز حرية الصحافة، في ظل استخدام تشريعات، أبرزها المرسوم 54، لملاحقة الصحفيين.",
+   "image": null
+  },
+  {
+   "title": "تراجع تاريخي للهجرة.. أمريكا التي بناها المهاجرون تضيق بهم في عهد ترمب",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a-%d9%84%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%a7%d9%84%d8%aa%d9%8a-%d8%a8%d9%86%d8%a7%d9%87%d8%a7?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797581717000,
+   "summary": "لأول مرة منذ عام 1954، فاق عدد المغادرين من الولايات المتحدة عدد الوافدين إليها، في ظل تشديد إدارة ترمب قيود الهجرة القانونية، وتوسيع حملات الترحيل، وفرض شروط جديدة على طالبي الجنسية.",
    "image": null
   },
   {
    "title": "\"لا نحتاج إليه\".. أسطورة بايرن ميونخ يرفض عودة ليفاندوفسكي - الجزيرة نت",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQR0o4LVdRRXZLaGxLSjlTN3ZnbWo1eVBsY3J1d3Fvc29xcGFVc1l1TlgtZDhVNmNITjBzd3VhNTBDd0o0N3c4Y21xWWdiTTlZek5XNlRlY2dHSHY1a0VLdm91bnpPZm9NNFBzSVhFUmNJakl6SHFzblRwUVBIUWxMVEdWU19EV0YzMmg4YmYzdjQtWXFpR3NHM2lYQXFKWVJHTlY5MFBLb29DMGN2SWtsam03SkZGNWZIRGJlZVBQYXFqRTJyTVIwM0RFcy1GLUowTUt1NXlfTUVqS0dYOGg4R0NGa0poU3J3d21KMzliWHBmYlc2X05Gazl2OUxkMGNTRXlpWjZaUVFHd0dqUTJybFRIUXNTTHdfMHVDQmg1X2Nxd2RkWVA3UlgxVnFIUE5pQm9hUF96ZjVIQnd6WVc2TnNKX2Q3STlBMFM3RjV1YV94TC1UQ3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOOGU2bEpCN3hvWjBGWk5UaHVIcWtKenlCVTMyS0FsRngwSm81RGw5akhPMzhES2xpQ0F2VjNfbi1tZjhhWmREcEk4R2JiRGVZaXQybE9nTVU5RHFfNVppZnFaVjU4NlhIUjhUZERaWUtVQUJKaU9VeFdEaVh4S3Y2YkRhWTA4bjNhR3VNNmRxRUVNdXhVZGJvRFo1Y0E5WTVnSjFmcXlZRGVWYzVxdl9OX0JPdW1HVDBTdkhIVnZrNExBb2toTWwwMEpscXl3bUVsZHp5d2p3TW1nT3N1b2J2TS1PWllqMHFNXzdoUGFDekRXY1dZX190UVJrZXliVUJyQlB2M2NrUUIwUk42TmlOWlp5ZEViSDFyYTRpSWlteHFhMkVCMmpOTnpYX3pYZFdERnJJRW9jdzhSUllXTmcza2xXVjJXU3BGYmFzb1Viaw?oc=5",
    "source": "جوجل نيوز رياضة",
    "category": "رياضة",
    "published": 1797581700000,
@@ -326,12 +569,39 @@
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912107/95/53/1-1912107.jpeg"
   },
   {
-   "title": "السوبر المصري في قطر 3 سنوات.. وقمة بين الزمالك والأهلي بنصف النهائي - صحيفة الخليج",
-   "link": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxOc0xhWnlPVHRvbldBS2F2YzJQTWp6TjRQRnBUb0NqcFM1Y0tLYXk2V3BDMTBGNzAtbUI4ZEV4ZGd1U2l4TnRUY2p2VjJYZlp5dFJlR2dzVEx3WGZiNngzbHZab0c0UVdEc21zX1J0QmRtVzZOYkI5eTZNdnh1S19CLTlDZGhzeVY4MmEwOHVsRHhibWNsRi1YdGxrR1VUN2ZuUVM5dTl5S0Y1TFB1QzNybXdXZlRJa3hoWGdfclotNDd4Mm40X0Y4T3VRQmpWYmNsQjZ3bVdqdUlkZHpUalNKV214TTdXNG5ySVVIYnlESTE0amxJVXU0LXZIWVMxMGpVS084bmVyQ2I5SWVTdE16Q3VNU0VacHg5aF80SElPaUIwWm9WSjk4YngzalR3TjFicjNGM0NGMEdUbjRwdmdfWGxyWFhTNWdpdnRNdmdRbVhIdXB3TTFUS19wQW5yZnd6anA2X29ma3FOX3NTZS12THI3YmpmME12cUJ3R2cxaUNNOWNmNWtacENuc3BueWJzVFRBMGFibFJEQlJ0VjZJeHVyaTJMY3hPRldtRGVkd28xOHA5Q3l2Qzc3bEhaNDQySXZlTUFPdnFuM3pDRkdzQmpiU3VSd0luZGhvNVluSVlXazF2QlNfbHZfZVZPd0JKWnpGTzRDNjVjY2hDRjg3MkIwMTFGY05xQ25EU2cyelNEbWFubGhyQ05hTlB4Vnl3MGZnNl83YldlVWI2cUd5QWY0ek92WnEwaGdlWDlrVGdVc3BDQ0NDLW9xVllLU244NTFjTkdSYms3Uk9VMXQ1MGRwZzhuN2pIOGtoQnNMb2xVanRoRllZNVlDdmFIOWFONzZEdngzTlQ?oc=5",
-   "source": "جوجل نيوز رياضة",
-   "category": "رياضة",
-   "published": 1797581008000,
-   "summary": "السوبر المصري في قطر 3 سنوات.. وقمة بين الزمالك والأهلي بنصف النهائي صحيفة الخليج",
+   "title": "رئيس الوزراء العراقي يصل إلى جرف الصخر بعد خروج كتائب حزب الله منها",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-3?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797581633000,
+   "summary": "وصل رئيس الوزراء العراقي علي الزيدي إلى منطقة جرف الصخر عقب استبدال القوات الأمنية في المدينة وانسحاب كتائب حزب الله العراقية منها.",
+   "image": null
+  },
+  {
+   "title": "وزير الخارجية الفرنسي يزور إسرائيل وسط مساع لترميم العلاقات",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a-%d9%8a%d8%b2%d9%88%d8%b1-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-2?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797581461000,
+   "summary": "تأتي زيارة بارو في ظل مساع إسرائيلية لإصلاح العلاقات مع العواصم الأوروبية، رغم استمرار الخلافات بشأن الاستيطان والاعتداءات على الفلسطينيين، إلى جانب ملفات إقليمية أبرزها مستقبل قوة اليونيفيل في لبنان.",
+   "image": null
+  },
+  {
+   "title": "إيطاليا.. مصرع 14 مهاجرا إثر اصطدام زورقهم بصخور قرب جزيرة لامبيدوزا",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7-%d9%85%d8%b5%d8%b1%d8%b9-14-%d9%85%d9%87%d8%a7%d8%ac%d8%b1%d8%a7-%d8%a5%d8%ab%d8%b1-%d8%a7%d8%b5%d8%b7%d8%af%d8%a7%d9%85?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797580997000,
+   "summary": "لقي 14 مهاجرا مصرعهم غرقا إثر اصطدام زورقهم المطاطي بالصخور قرب جزيرة لامبيدوزا الإيطالية، بينما أُنقذ 32 آخرون وسط استمرار البحث عن مفقودين بعد انطلاق القارب من زوارة الليبية.",
+   "image": null
+  },
+  {
+   "title": "تركيا تتعهد بحماية مصالحها التجارية في مواجهة قواعد \"صنع في أوروبا\"",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d9%85%d8%b5%d8%a7%d9%84%d8%ad%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797580757000,
+   "summary": "وزارة التجارة التركية تقول إنها ⁠ستتخذ جميع ⁠التدابير اللازمة لحماية مصالحها وحقوقها في قطاع الصناعة في إطار اتفاقاتها مع الاتحاد الأوروبي.",
    "image": null
   },
   {
@@ -353,12 +623,75 @@
    "image": null
   },
   {
+   "title": "الجيش السوداني يعزز قواته بالقضارف على حدود إثيوبيا",
+   "link": "https://www.aljazeera.net/video/2026/12/18/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d8%b2%d8%b2-%d9%82%d9%88%d8%a7%d8%aa%d9%87-%d8%a8%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797579494000,
+   "summary": "دفع الجيش السوداني بكتيبتين قتاليتين جديدتين إلى ولاية القضارف لتعزيز وجوده على الحدود مع إثيوبيا، معتبرا هجمات مسيرات الدعم السريع إعلانا عن فتح محور قتالي جديد.",
+   "image": null
+  },
+  {
    "title": "تقرير: \"هواوي\" تستهدف شحن أكثر من مليوني شريحة ذكاء اصطناعي في 2027 - العربية",
    "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxQQ1E4RmZhT0JRRW9sRnVhekJwdnNfWmJfWFppRmNkaV93eF9STGt4WlBtaEdoMVRTd2FrZm11SGdDYVROc084T3VBTTNWcmZOVktuNWltTFh2Y1JTYy1ncG1LTE93NUFZcHlsSEh6V1VCZ2FDSldvYTdYTHp6ZnZZVjN5V19LSGRzeWZoNG5CRjZrQzl2Yzc5QXJPM2thYkZhSndBVzdzeUhKTXJ4RTg2UVVUWGxQNldUR0tHZUxjVEFGR3NBVDNoRTdyM0xMTG9IMGlBYmhkVjR5clVHY0tYV1lTbTFvMkViRlNiUjVnUUZCWkcxaks2a01TNV9pMHpCTFp5WTRTLWQ3WXR0eFBmaFlvbTJYUW92UExLRDdEQ0hsVW5nWUhMb0RJa0FuUVlpMjNudTVRb2dONDZ4dU5fWlhoX1RIaFFfTEtuRjY2Q05ycUk1dDk4NjNHZG1vTy13NHRTSGc2ZjZPX0ZaWlJKMjIxR291S1laSi15TjMwdXF6dmhoZEZnaE82WnpfN01iUWZPckZpYklFREotcW9NZ092TXpkV3JpMFZWYTlNWGZmY3J2cFQ0LW9rcS1zY3RVb3ZENjFfa2ZaeHdWM0dmVUExWndxd1o4cm1iVEhuZUlIQnRlVkgzX1FWU1BHWkdoLUYyTTFBa2xSRmVoWl8wUElGUS3SAYoEQVVfeXFMTmVpMW5zNTEtT1pDbjRhc2g3S0lvSFE4S3hMM0ZyYmt1NkFOVmdfR01mRjNyZ2xSVkF0VnVaT0RmaEpKWWIzVDhYSjRQQWJhYThwS2F3cVhLMXBmclhIWEtiaV9jU3E1YUFKSk42M2piYUxtYVQ1dFU2YTFORnR1anZiMXl1bG8yaE5TLVdlT3owMXJ0QWF0SjE4c004Y25OX2hhVGlFa2xYTGtNeGU5ai1EQ3EtWTZLbEFjZkR5VU9DWHVpNHE2ZFFhRFE0NmlvbEhPM241TUtQeS1IZ0pibnVmSU10cG9SbkFSTTRhUTkyaG1SSjZUeU5KY0Z2aUpjb19hMkFmc05WWGQ1ZXo0enBRb0oyR2RfZF92VzIwWTluYXA2WGlYWGdqZWYxcTVSSHhfdmVwMGYyMGRabUZyMUdoUVY5MWNaMWJaTXB5RW9aYTk1emZ0TmI3eFJlU2UzTDdaSWJnWjhBdkJGTkc5TjFtWUYtODRWNHM5UHpTbXJEeDR3ZUFnOHZTUXJtZDFkaTJ0VFBCZ1NuWUF6eldaeWluRGUxNzVQZXVaVTFVT1VjT3RRUGNZTGhfS3F6QjFENlk2VXctb1YtbkRrempfZE5SS3MxTWFVQ2Z3UnNNcGhlRDdVc1d0U1BrSTFJRWdUd1NDckpuVjBiWGRaeW1TVm9pOU9aMG9CbjRR?oc=5",
    "source": "جوجل نيوز تكنولوجيا",
    "category": "تكنولوجيا",
    "published": 1797579480000,
    "summary": "تقرير: \"هواوي\" تستهدف شحن أكثر من مليوني شريحة ذكاء اصطناعي في 2027 العربية",
+   "image": null
+  },
+  {
+   "title": "احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف استهداف العرب",
+   "link": "https://www.aljazeera.net/video/2026/12/18/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%b6%d8%af-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d8%ab%d9%8a%d8%b1?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797579464000,
+   "summary": "تتصاعد مظاهرات اليمين الإسرائيلي ضد حكومة غادي آيزنكوت وسط اتهامات لبنيامين نتنياهو وإيتمار بن غفير بالتحريض على العرب ومحاولة نزع الشرعية عن تمثيلهم في الكنيست.",
+   "image": null
+  },
+  {
+   "title": "مغاربة يتخوفون من تكرار سيناريو إلغاء شعيرة ذبح الأضاحي العام المقبل",
+   "link": "https://www.aljazeera.net/video/2026/12/18/%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%8a%d8%aa%d8%ae%d9%88%d9%81%d9%88%d9%86-%d9%85%d9%86-%d8%aa%d9%83%d8%b1%d8%a7%d8%b1-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88-%d8%a5%d9%84%d8%ba%d8%a7%d8%a1?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797579439000,
+   "summary": "تسود في المغرب حالة من الجدل بشأن مصير شعيرة ذبح الأضاحي العام المقبل، بعدما كشفت المعطيات الحكومية فجوة كبيرة بين احتياجات المواطنين والإنتاج المحلي من الأغنام.",
+   "image": null
+  },
+  {
+   "title": "الاحتلال يقمع فلسطينيين برام الله بعد استيلاء مستوطنين على أراضيهم",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%8a%d9%82%d9%85%d8%b9-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d8%a8%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d8%b9%d8%af?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797579217000,
+   "summary": "أطلقت قوات الاحتلال الإسرائيلي قنابل الصوت، اليوم الجمعة، على فلسطينيين لمنعهم من الاحتجاج على استيلاء مستوطنين إسرائيليين على أراضيهم غربي مدينة رام الله بالضفة الغربية المحتلة.",
+   "image": null
+  },
+  {
+   "title": "محاور المدينة تشتعل.. تعز تحت ضغط عسكري واسع",
+   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%aa%d8%b9%d8%b2-%d8%aa%d8%ad%d8%aa-%d8%b6%d8%ba%d8%b7-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d9%88%d8%a7%d8%b3%d8%b9-%d9%85%d8%b9%d8%a7%d8%b1%d9%83-%d8%b9%d9%86%d9%8a%d9%81%d8%a9-%d9%84%d8%a7?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797579209000,
+   "summary": "تشهد مدينة تعز تصعيدا عسكريا عنيفا على مختلف الجبهات وغارات جوية مكثفة، وحديث عن تقدم حوثي في مواقع بجبل صبر، وسط مخاوف من تفاقم الوضع الإنساني في المدينة المحاصرة.",
+   "image": null
+  },
+  {
+   "title": "«الشباب والرياضة» بجنوب سيناء تنفذ فعاليات برنامج «ألوان المستقبل» للفنون التشكيلية للنشء - المصري اليوم",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNTnh6RDRuUG13TzcyODI5Qzk5aXg4anRZek1EV2VteHFKem5NYzVwWDlvU19ZdjBQYkxGcTZpOHR2cFNWWXFyX1d1bkVYaHhtSzJSM3FfbllENDAxUk9F?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797579120000,
+   "summary": "«الشباب والرياضة» بجنوب سيناء تنفذ فعاليات برنامج «ألوان المستقبل» للفنون التشكيلية للنشء المصري اليوم",
+   "image": null
+  },
+  {
+   "title": "لعبة الجواسيس الكبرى.. هكذا تم اختراق السر النووي الأمريكي",
+   "link": "https://www.aljazeera.net/opinions/2026/12/18/%d9%84%d8%b9%d8%a8%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b3%d9%8a%d8%b3-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d9%85-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797578980000,
+   "summary": "يستعرض المقال تحولات العمل الاستخباراتي منذ الحرب الباردة، واختلاف العقائد الاستخباراتية الأمريكية والروسية والصينية، وتأثير الذكاء الاصطناعي الوكيل في موازين الهجوم والدفاع السيبراني.",
    "image": null
   },
   {
@@ -425,6 +758,24 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d008/live/15ea7520-faa9-11f1-857b-116d6e26972c.jpg"
   },
   {
+   "title": "كرة القدم الجامعية في أمريكا .. حين يلتقي التعليم بالرياضة - Argaam",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUGRWN3Fndkx1MkpmSndxY2dPSHo1b2liaXhUekg1SHA3SDM2dnFiclhHS04yTHJEUTdCbkgxVlpLWVNBNFNRUDRRSzFVbzBFdUdnUFJiTnB3d3NITXdwTS1vU3RSeWxsWXc?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797578396000,
+   "summary": "كرة القدم الجامعية في أمريكا .. حين يلتقي التعليم بالرياضة Argaam",
+   "image": null
+  },
+  {
+   "title": "بعد عامين على سقوط الأسد.. ماذا تحقق من أولويات السوريين؟",
+   "link": "https://www.aljazeera.net/politics/2026/12/18/%d8%a8%d8%b9%d8%af-%d8%b9%d8%a7%d9%85%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%b3%d9%82%d9%88%d8%b7-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%86?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797578152000,
+   "summary": "بعد عامين من سقوط نظام بشار الأسد، يستعرض تقريرنا مناظرة برنامج \"أولويات\" حول إنجازات المرحلة الانتقالية، وتأجيل الحياة الحزبية، وتحديات الاقتصاد والسلم الأهلي في سوريا.",
+   "image": null
+  },
+  {
    "title": "بقانون جديد.. ألمانيا توسع قدراتها العسكرية",
    "link": "https://www.skynewsarabia.com/world/1912121-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D8%B3%D8%B9-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
    "source": "سكاي نيوز عربية",
@@ -452,21 +803,21 @@
    "image": null
   },
   {
-   "title": "19 قتيلا على الأقل جراء انهيار طيني بجبال الأنديز في بيرو",
-   "link": "https://www.aljazeera.net/news/2026/12/18/19-%d9%82%d8%aa%d9%8a%d9%84%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d8%b7%d9%8a%d9%86%d9%8a-%d9%81%d9%8a?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797577200000,
-   "summary": "تسببت السيول الطينية في بيرو في طمر عشرات المنازل وتشريد عائلات، وسط مخاوف من انزلاقات جديدة مع استمرار عدم استقرار التربة في المنطقة.",
-   "image": null
-  },
-  {
    "title": "لاعب تركي يصلي أمام المنتخب الإسرائيلي خلال بطولة أوروبا للتايكوندو (فيديو)",
    "link": "https://www.aljazeera.net/sport/2026/12/18/%d9%84%d8%a7%d8%b9%d8%a8-%d8%aa%d8%b1%d9%83%d9%8a-%d9%8a%d8%b5%d9%84%d9%8a-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8?traffic_source=rss",
    "source": "الجزيرة",
    "category": "العالم",
    "published": 1797577200000,
    "summary": "لاعب المنتخب التركي للتايكوندو فرقان عبيدة تشام أوغلو، أدى الصلاة أمام أعضاء المنتخب الإسرائيلي داخل صالة للتدريبات في مشهد حظي بانتشار واسع.",
+   "image": null
+  },
+  {
+   "title": "19 قتيلا على الأقل جراء انهيار طيني بجبال الأنديز في بيرو",
+   "link": "https://www.aljazeera.net/news/2026/12/18/19-%d9%82%d8%aa%d9%8a%d9%84%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d8%b7%d9%8a%d9%86%d9%8a-%d9%81%d9%8a?traffic_source=rss",
+   "source": "الجزيرة",
+   "category": "العالم",
+   "published": 1797577200000,
+   "summary": "تسببت السيول الطينية في بيرو في طمر عشرات المنازل وتشريد عائلات، وسط مخاوف من انزلاقات جديدة مع استمرار عدم استقرار التربة في المنطقة.",
    "image": null
   },
   {
@@ -578,39 +929,12 @@
    "image": null
   },
   {
-   "title": "مقترح إلغاء مجلس اللوردات.. ما دلالة تعليق قصر باكنغهام؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/18/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%84%d9%88%d8%b1%d8%af%d8%a7%d8%aa-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ae%d8%b1%d8%ac-%d9%85%d9%84%d9%83?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797575256000,
-   "summary": "جرت العادة أن يبدي ملك بريطانيا تحفظاته على سياسات الحكومة خلف أبواب مغلقة. فما الذي دفع قصر باكنغهام إلى التعليق علنا على خطة لإلغاء مجلس اللوردات بعد نحو 700 عام على تأسيسه؟",
-   "image": null
-  },
-  {
    "title": "\"أنثروبيك\" تطلق ميزات صوتية جديدة في \"كلود\" للحواسيب لمنافسة \"SkyDive\" من \"OpenAI\" - العربية",
    "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPN3FCTEtRejlEVzItb1NfaVZCc3hKMi1NWWk3QnZBanVBUEdTcVNQeHRqaE9CY3BYWFA2NEsxOVRyUjlwUmZlVkZBLV9DRjlhWFBmTTdzNVM1QWI1WEtMNjhTMVJra045dWFUTkRTZXM0TjIyNXpPRDZoYlhvbkJ0TnQ3OUFJYUhOa21OdnpPd2t2NTR1eTAybElEYlVJY1VxN18yR25rYXVVUlluLTE5Q19QLXhTNXZ2akRIN2NoM0ljTTFGTHg2SnFHTVlRd1BjUTlHY0pIem45eG43NFlGV1lOck9YMDNVTlIyNnh5QmpLVktFNjQtLVJwbklMVEN6NlJpSmlmNTl3UkdiMXpMLWxBSDdrTlh3NHBnTlo5Wl9pb3BBemo1VGFDcmRsbW43dUJiUDJxSFhUTHBEYkRmNEtabjdscnZBVGV1YWpVYmtpWklvcS1USUw3TFdUeVNUV21SSnlBUk03UG5jWThnakNiY2tlNHlueUhqUG1nNm85N3J3UE1fRGpMd3VpYnNFYnNfS05razF1aWpYMDJlWDZ4TVg1MGdEeEN2SEd4VnU1dWZzMmZlRGdiMDBVR0JGalc0bnZELTJnOFg0X2ZsbGxobmJJOHpnV21QclozaFB0RlVkTUE5TEhJUXlmZUltbHNQNE1B0gH7A0FVX3lxTFAyNmpwWkVNZGRTcDczU2prS1JqdmU0U0hUMXJ5OGJ2dl84TU12VHhFMklKRUZWNTJZd2xuNnBoX1dCeDE4UVVSeFpUa2hYT1BsUVFkSl8xeDhlUnF3UDI0UHZnemR6Nks5UlhMTTBKMkRqeElqY2pVYWY4ODU2YUg5NmFUQkJuVHdKWk84OGxOVG92c2dNbXp5d2tMOHhmbFk4amNvV2RYN0J1STJiRFlUVG1hQ0Vwa21ORUhaZ2tBZWhlYkJSN05mSnBqbkdsTDBCQ3Q0OHRGZ1ZtNUQtZ2tNanNtYWVxN3ZBMzhBeWNBRlI0RllFNTBvbmNUWmZFT3RhXzlqYW9ZUnRrRnVJUXVGTmZlckxpME03TTBkdnFVYTB4V2hXdFVtTXlkWFBCNGJuRWFEWnpaZ3VtVDJPcHVGTGtaLXhxQjZLY3VjbXg1TzQyUkVKQlNnOFRGd21KUDkyU2YtYl9zSzVjQVp4Ny1PU1NNVW5PLURaZmhJVl9SbDJsdm5LUE9BLXRNZXROb2stMmt6SW9ucFJMS3BKSU5qalRsQnFnckdnZ29qaWdJVzV2cjZldldDaDdScGFnNUdKbFk1T0R6QlJXaDZNNXVCc2hBMlRsdFpTelBEeHhtUDRQTVM5dEF4enlJNzdpT2lhRnNpYkhlMkN2QQ?oc=5",
    "source": "جوجل نيوز تكنولوجيا",
    "category": "تكنولوجيا",
    "published": 1797575220000,
    "summary": "\"أنثروبيك\" تطلق ميزات صوتية جديدة في \"كلود\" للحواسيب لمنافسة \"SkyDive\" من \"OpenAI\" العربية",
-   "image": null
-  },
-  {
-   "title": "أكبر 10 اقتصادات في العالم.. كيف تتغير خريطة القوة الاقتصادية؟",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%a3%d9%83%d8%a8%d8%b1-10-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%83%d9%8a%d9%81-%d8%aa%d8%aa%d8%ba%d9%8a%d8%b1?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797575004000,
-   "summary": "تقف أمريكا والصين على قمة أكبر اقتصادات العالم عام 2026، بينما تقود الهند النمو الأسرع بين الكبار، وتتصدر السعودية والإمارات عربيا، وسط سباق عالمي تحسمه التكنولوجيا والمعادن الحيوية.",
-   "image": null
-  },
-  {
-   "title": "في يومهم العالمي.. مصير المهجّرين العرب بين تشدد أوروبا وعبء الجنوب",
-   "link": "https://www.aljazeera.net/politics/2026/12/18/%d9%81%d9%8a-%d9%8a%d9%88%d9%85%d9%87%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%85%d8%b5%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%87%d8%ac%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797574947000,
-   "summary": "تعيد الحروب في فلسطين والسودان وسوريا واليمن رسم الخريطة السكانية للمنطقة، ومع اليوم الدولي للمهاجرين يواجه الملايين تشديد اللجوء وتسييس قضاياهم، فهل يكفي انتهاء القتال لضمان عودتهم وحقوقهم؟",
    "image": null
   },
   {
@@ -623,15 +947,6 @@
    "image": null
   },
   {
-   "title": "محافظ إدلب يزيح الستار عن ميوله الكروية ويكشف عن توقعاته لبطل الليغا والأبطال (فيديو)",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a5%d8%af%d9%84%d8%a8-%d9%8a%d8%b2%d9%8a%d8%ad-%d8%a7%d9%84%d8%b3%d8%aa%d8%a7%d8%b1-%d8%b9%d9%86-%d9%85%d9%8a%d9%88%d9%84%d9%87?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797574440000,
-   "summary": "السياسي السوري ومحافظ إدلب محمد عبد الرحمن يكشف بطرافة عن ميوله الكروية ويتوقع بطل الدوري الإسباني ودوري أبطال أوروبا هذا الموسم.",
-   "image": null
-  },
-  {
    "title": "رياضة - اتحاد حي السلام والأحرار يعبران إلى نهائي بطولة الوفاء لرئيس نادي المكلا لكرة اليد - عدن الغد",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YYWV1bnJRZTNfUzJHb3Z4SFl1Z25JazN1U1ItT2VEZWRnaklZclVHNkVRa29ETHM0S1I4bFkydzZod284NnZpMG13?oc=5",
    "source": "جوجل نيوز رياضة",
@@ -641,21 +956,12 @@
    "image": null
   },
   {
-   "title": "من يواجه ليفربول ومانشستر سيتي؟ نتيجة قرعة نصف نهائي كأس الرابطة الإنجليزية",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d9%85%d9%86-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a-%d9%86%d8%aa%d9%8a%d8%ac%d8%a9?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797573834000,
-   "summary": "أجريت قرعة نصف نهائي كأس الرابطة الإنجليزية 2026-2027 وأسفرت عن مواجهتين قويتين لكل من ليفربول ومانشستر سيتي حامل اللقب.",
-   "image": null
-  },
-  {
    "title": "ليلة شديدة البرودة اليوم.. الصغرى تصل لـ6 درجات وفرص أمطار خفيفة بعدة مناطق - اليوم السابع",
    "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxNYzlGb184Sk5aNE9tcm8wS1IzNFBMVlp3VEZaY21qN3lObDV1Ty1uNzdFQWZyRFpqOXVRUEtxc0VfM01za0VlTGFCbHQ2cF9jbktyR2FuTS1CcHY1S05nU0NabDE5VnVNR2I5cUNoNG5Qa3dNTG11WklTSk1fX1YtODk4S2lZVndoS0tiSjlkNVRhMXdWT2s1TTJzVGo1MmdFZWxvSzdyaGhzM2VvRlZHdXkzenRlVm03UFRac25URnl3ZnZNWU9JOGJtUDE4ZjRUMXowR3ZBTjQtQVZNeXBUM0hBU1dqWWFxR2pBaDlaMWIydklnY1NFMDdkQWgwbUV1bGhRWGtyQ2ozOFJCU1J2ZnhBTWdZRXVuU0JsbEg0cWpzaHd2MEVkR3pkLVREeGdOeVA2T1RrbXphYlpEa21tV3VRaXlDOC1rSFQxTTVtaDl0MWVBMnlNX2JoclBkS2VJaEVURnVQblE4Wm1sRjFfVC11TUdfMEZlVFduNHdBeGtHV0NxdjdQX1ItM2ZZMUNZVndfNzB0ZGZXVmNZUjdEUGt5OUNVUVF6WUdTdTNoNU1SU0RpZHIzMGpkRDBJdzBSamtxXzNsU3BtNjlSRWU0dzR4cG11cjdT0gHTA0FVX3lxTE9JY1Z5V0g3SlVCXzc5NjRtZmRicmRMWElFOTRDMGlib3pNTHF6bC1iTmRwZEU1UFN6cFBQd1JoWGZDendXaWNnWlFqLWRJRmctc3pfTTVxVi1Ic2IyLThVbV9Rdlg2ZDdGTktoMXdFQ2FlODkxV3RrYTF0UjB0VGZRNG44QklyTFg0cFRJMUw4MnZGTV84X21BbTZvU2RoSVY1dmNjcmxYeG0tZ19rdG9IM1FlYWk1cmpMN2JtQXJ4dVV4LXZUTFNSODlDT2xsZVFqQUJ2SkVjTnRRUXVRRUU2c2NpWHQ2dm9XOEt1ZmlXRVFDSEZOQ1hweC03YzZkajhpZlZENmJEUTlCTmx1dnRlNjlYWVRRcFkxZnJGNDNHTkpHakNjQ0ItSlFIVnhmUmZ5VmEyekNCdWRvaEVPM3BXZDNfdGtmbDY2M3JQTklFMi1lSFBqRkhRNHF5blFTTTlLT2kxb3NkQktVN0NUa2NSM3ZYVnoxWVR4OTBrRGdNYVpIRmFRMUhzNVZ3NFBFVEhqb2ExTlhtS18zWVZyaWdkaFVCY29jTkU3eUNEdkxIbGxBVnBHZkQ5S1N6YlRNbEhmU3lQT1ZGSF9qX3RBQ1M5Nmp3?oc=5",
    "source": "جوجل نيوز مصر",
    "category": "مصر",
    "published": 1797573600000,
-   "summary": "ليلة شديدة البرودة اليوم.. الصغرى تصل لـ6 درجات وفرص أمطار خفيفة بعدة مناطق اليوم السابع الصغرى تصل إلى 6 درجات.. الأرصاد تحذر من ليلة شديدة البرودة اليوم اليوم السابع الأرصاد تُحذر من حالة الطقس اليوم الجمعة: اتخذوا الاستعدادات اللازمة المصري اليوم بيان عاجل ",
+   "summary": "ليلة شديدة البرودة اليوم.. الصغرى تصل لـ6 درجات وفرص أمطار خفيفة بعدة مناطق اليوم السابع الأرصاد تُحذر من حالة الطقس اليوم الجمعة: اتخذوا الاستعدادات اللازمة المصري اليوم بيان عاجل من الأرصاد الجوية بشأن آخر تطورات حالة طقس الخميس Masrawy درجات الحرارة اليوم ا",
    "image": null
   },
   {
@@ -666,15 +972,6 @@
    "published": 1797573500000,
    "summary": "تشهد المؤسسات المتحفية في أوروبا وأميركا الشمالية تحولاً متسارعاً في سياسات عرض الرفات البشري، إذ أقدمت متاحف بارزة على إزالة المومياوات المصرية القديمة من قاعات العرض العام أو حجبها بأغطية خاصة، استجابةً لمعايير أخلاقية متصاعدة تدعو إلى صون كرامة الموتى واحتر",
    "image": "https://images.skynewsarabia.com/images/v1/2018/02/25/1024915/95/53/1-1024915.JPG"
-  },
-  {
-   "title": "بالفيديو.. المصري إبراهيم عادل يسجل ثلاثية ويحتل صدارة هدافي دوري المؤتمر",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d8%a8%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%b9%d8%a7%d8%af%d9%84-%d9%8a%d8%b3%d8%ac%d9%84?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797573377000,
-   "summary": "سجل المصري الدولي إبراهيم عادل ثلاثية في فوز فريقه نوردشيلاند على كوبس في الجولة الختامية من دوري المؤتمر الأوروبي.",
-   "image": null
   },
   {
    "title": "جرف الصخر.. اختبار الزيدي لاستعادة هيبة الدولة العراقية",
@@ -704,15 +1001,6 @@
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912096/95/53/1-1912096.png"
   },
   {
-   "title": "\"لا مزيد من التسوق في أوروبا\".. وزير خارجية أوكرانيا يرحب بالعقوبات على الرياضيين الروس",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d9%84%d8%a7-%d9%85%d8%b2%d9%8a%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%82-%d9%81%d9%8a-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%b2%d9%8a%d8%b1?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797572384000,
-   "summary": "الحرب بين روسيا وأوكرانيا لا تقتصر فقط على ميادين القتال، بل تمتد إلى كافة المناحي ومنها الاتجاه الرياضي.",
-   "image": null
-  },
-  {
    "title": "إيران تعلن انفجار 4 ناقلات نفط في مضيق هرمز",
    "link": "https://www.skynewsarabia.com/world/1912095-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-4-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
    "source": "سكاي نيوز عربية",
@@ -740,66 +1028,12 @@
    "image": null
   },
   {
-   "title": "ارتفاع حصيلة قتلى انفجار منجم فحم في شرق الهند إلى 42 شخصا",
-   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d9%82%d8%aa%d9%84%d9%89-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%85%d9%86%d8%ac%d9%85-%d9%81%d8%ad%d9%85-%d8%a8%d8%b4%d8%b1%d9%82?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797571529000,
-   "summary": "تواصل فرق الإنقاذ في الهند جهودها لانتشال ضحايا انفجار منجم الفحم، وسط مخاطر الغازات السامة وتضاؤل فرص العثور على ناجين.",
-   "image": null
-  },
-  {
    "title": "حلفاء ترامب ينقلبون على بعضهم.. خلاف علني وفوضى - العربية",
    "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQNHppZkpKUHVILUlaeVRlaVlCQ1EycjQxLTBxV3BpR2FkQ2ZNeDlXWFdnYnFUWVpsdFpoYkxnNXFMTXVOQVFiUFhYbVZ5QkhxX2ZUdVlZWmoxTGpMRVkwZUhiMW9pelMzMU0ydl9UeURDSXhra2lRZzFMaU9tSUdDUTJMVnR1VnB5UjhzcldaVGo5UmctdGNEQVhaREVlYV9nallHTlBtLWlyUzdzcDBnV3Z0VC1zbzA4RUV3R1owQWN1UnRHbXlLcEZnZXdvMFBFUWV5R0p6bG44REhiS3NDcXNmSXNfNVBoSWg1NGxWZ3BVTzBvUW55NVhUZmd0LU5VcVFSS3phR0dhaDZIdm5KSkpfR1ZxVk1Cbkh0NXBfSlNCVzMwWUdzOG1PdkRqWnFLQzRoVW1sQ0RZS0NQekdwaWhfcHBvQTEzcU9sT3NrbWU1bUR6RjB0ZHVfZWwzMTJiLXViWkF4eUJUQXVrRFMyaVMybHc2MEw2bWtRVnRsY3lxYnJYTk03OUltRUhtREVnV2xlX3plTHNJVzlINEpPRkt3WjV5eFJzV3hjdERtd1dnMmZSUEduazFRc2vSAcIDQVVfeXFMT0JPSnFWdG5UbUd3Y2FFSjF0RTdwR0dDZUtEcjBrN1preURiZmFJeWVwYTQ0N1kxa2swVkZFcldhbW9xdnBRNVlZSW14bHJJUkFPOFE2dlRsNjUweGVnZU96R0FNaDFPRDNQbFRZRkRCVkI4WElpa0RBbURmNzFSYXdHOUsxMi1jbGZYb1pMYjBpakxmUzZXZHByR09SbXlOaDNyR0tVS1VNejdkU3Q0TVN1bWxUc0lSbl9WdzRNdGxrOF9IUG9fNWVaZ2VSMm1aSXR5cXpIdWtGRFlDMlc0cGt5LVN5cjZocS1JOVpwZ0FZRVBkM1ZJLXNwaWp1dmJSUTBuTDdmQlJJbkxCWEdpQlRLQ2psbUlBQmY0d0NrcjNEeEtOZXlxLWdaSVdoQnk1NldfeklUanMwdXVCSTJsZDlQck9YTDc3MnZSanlZYl9zNGdDcXVsTmFOalBpVmZ2aS1kTUtJbGZKMEJETTA1a3dyckYwbGlyZmlpajdjZlBnMDdCb2c5a3BtM0RtWk1MY0ptTGlNOVBlenZiWERzUlFwckw4WWlGN1JFS3dwVkxoNU9PUks2alBYaFV2dzh5QVJn?oc=5",
    "source": "جوجل نيوز مصر",
    "category": "مصر",
    "published": 1797571500000,
-   "summary": "حلفاء ترامب ينقلبون على بعضهم.. خلاف علني وفوضى العربية كش ملك.. الكونجرس يرفض «فيتو ابستين» متجاوزا قرار ترامب.. ماذا حدث؟ اليوم السابع الكونغرس يتجاوز فيتو ترمب..ما الذي سيتغير بعد إقرار تشريع نشر ملفات إبستين الجزيرة نت مجلس النواب الأمريكي يصوت بأغلبية ساح",
-   "image": null
-  },
-  {
-   "title": "توسيع \"اتفاقات أبراهام\" في عقيدة آيزنكوت.. خطاب سياسي يكذبه التصعيد الميداني",
-   "link": "https://www.aljazeera.net/politics/2026/12/18/%d8%aa%d9%88%d8%b3%d9%8a%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d8%a7%d8%aa-%d8%a3%d8%a8%d8%b1%d8%a7%d9%87%d8%a7%d9%85-%d9%81%d9%8a-%d8%b9%d9%82%d9%8a%d8%af%d8%a9?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797571424000,
-   "summary": "مع انتقال السلطة إلى غادي آيزنكوت، يصطدم خطاب \"السلام وتوسيع الشراكات\" بواقع التصعيد في غزة والضفة ولبنان؛ فهل تحمل الحكومة الإسرائيلية الجديدة مراجعة لعقيدتها الأمنية أم تغييرا في التكتيك فقط؟",
-   "image": null
-  },
-  {
-   "title": "\"لا نحتاج إليه\".. أسطورة بايرن ميونخ يرفض عودة ليفاندوفسكي",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d9%84%d8%a7-%d9%86%d8%ad%d8%aa%d8%a7%d8%ac-%d8%a5%d9%84%d9%8a%d9%87-%d8%a3%d8%b3%d8%b7%d9%88%d8%b1%d8%a9-%d8%a8%d8%a7%d9%8a%d8%b1%d9%86-%d9%85%d9%8a%d9%88%d9%86%d8%ae-%d9%8a%d8%b1%d9%81%d8%b6?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797570900000,
-   "summary": "عبر أسطورة بايرن ميونخ لوتار ماتويس عن عدم ارتياحه لفكرة التعاقد مع روبرت ليفاندوفسكي في الوقت الراهن لسد مكان الإصابات التي ضربت الفريق.",
-   "image": null
-  },
-  {
-   "title": "إغلاق جسر القرم بعد استهدافه.. قتلى وجرحى بهجمات في لوغانسك وزاباروجيا ودنيبرو",
-   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%a5%d8%ba%d9%84%d8%a7%d9%82-%d8%ac%d8%b3%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d9%85-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81%d9%87-%d9%82%d8%aa%d9%84%d9%89?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797570597000,
-   "summary": "تصاعد التوتر بين روسيا وأوكرانيا مع تبادل هجمات بالطائرات المسيرة تسبب في مقتل وإصابة العشرات وإعلان موسكو وكييف اعتراض مئات المسيرات.",
-   "image": null
-  },
-  {
-   "title": "النفط يتجه لتحقيق مكاسب أسبوعية تتجاوز 5% وسط مخاوف بشأن الإمدادات",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%aa%d8%ac%d9%87-%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d8%a9?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797570431000,
-   "summary": "تتجه أسعار النفط لتحقيق مكاسب أسبوعية تتجاوز 5% رغم تراجعها اليوم الجمعة، وسط تصاعد الهجمات على الناقلات في الشرق الأوسط ومخاوف من اضطراب الإمدادات العالمية، بالتزامن مع انخفاض المخزونات الأمريكية.",
-   "image": null
-  },
-  {
-   "title": "الأمم المتحدة: حياة مليون شخص في تعز على المحك",
-   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d8%b9%d9%84%d9%89?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797570362000,
-   "summary": "حذّر مفوض أممي من أن حياة نحو مليون شخص في تعز باتت مهددة جراء القتال ووصول الوضع الإنساني هناك إلى \"نقطة حرجة\" وسط نقص الإمدادات الأساسية والمساعدات الإنسانية.",
+   "summary": "حلفاء ترامب ينقلبون على بعضهم.. خلاف علني وفوضى العربية \"سأستخدم الفيتو مراراً وتكراراً\".. ترامب يتعهد بعرقلة تشريع للكشف عن المزيد من وثائق قضية إبستين CNN Arabic قانون جديد يفتح الباب أمام كشف المزيد من أسرار إبستين سكاي نيوز عربية الكونغرس يتجاوز فيتو ترمب.",
    "image": null
   },
   {
@@ -821,34 +1055,7 @@
    "image": null
   },
   {
-   "title": "غزة.. وفاة رضيعة جراء البرد الشديد وتحذيرات من تدهور إنساني بالقطاع",
-   "link": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%a8%d8%ba%d8%b2%d8%a9-%d9%88%d9%81%d8%a7%d8%a9-%d8%b1%d8%b6%d9%8a%d8%b9%d8%a9?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797569943000,
-   "summary": "أعلنت وزارة الصحة في قطاع غزة وفاة رضيعة عمرها 33 يوما بسبب البرد الشديد ليرتفع عدد وفيات الأطفال منذ بداية الشتاء إلى 3.",
-   "image": null
-  },
-  {
-   "title": "\"كونوا لها أهلا وعزوة\".. عروس غزية تزفها عمّان بعد نداء من خان يونس",
-   "link": "https://www.aljazeera.net/news/2026/12/18/%d9%83%d9%88%d9%86%d9%88%d8%a7-%d9%84%d9%87%d8%a7-%d8%a3%d9%87%d9%84%d8%a7-%d9%88%d8%b9%d8%b2%d9%88%d8%a9-%d8%b9%d8%b1%d9%88%d8%b3-%d8%ba%d8%b2%d9%8a%d8%a9-%d8%aa%d8%b2%d9%81%d9%87%d8%a7?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797569779000,
-   "summary": "لبّى مئات الأردنيين نداء عائلة العروس الفلسطينية روان النجار، وشاركوا في حفل زفافها بالعاصمة عمّان، لتعويضها غياب أهلها الذين حالت الحرب والظروف في غزة دون حضورهم فرحتها.",
-   "image": null
-  },
-  {
-   "title": "إندريك يعلنها: أريد الرحيل عن ريال مدريد",
-   "link": "https://www.aljazeera.net/sport/2026/12/18/%d8%a5%d9%86%d8%af%d8%b1%d9%8a%d9%83-%d9%8a%d8%b9%d9%84%d9%86%d9%87%d8%a7-%d8%a3%d8%b1%d9%8a%d8%af-%d8%a7%d9%84%d8%b1%d8%ad%d9%8a%d9%84-%d8%b9%d9%86-%d8%b1%d9%8a%d8%a7%d9%84?traffic_source=rss",
-   "source": "الجزيرة",
-   "category": "العالم",
-   "published": 1797569721000,
-   "summary": "أعلن البرازيلي إندريك رغبته في الرحيل عن ريال مدريد إما في نهايات ديسمبر أو بدايات يناير على أقصى تقدير.",
-   "image": null
-  },
-  {
-   "title": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
+   "title": "مجلس السلام الذي أسسه ترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
    "link": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
    "source": "بي بي سي عربي",
    "category": "العالم",
@@ -961,7 +1168,7 @@
    "source": "جوجل نيوز مصر",
    "category": "مصر",
    "published": 1797561000000,
-   "summary": "هبوط عالمي الآن.. سعر الذهب اليوم الجمعة 18-12-2026 المصري اليوم ثاني خسارة أسبوعية للذهب.. هل انتهى زمن الصعود وبدأ زمن التراجع؟ اليوم السابع الذهب يرتفع لكن توقعات الفائدة الأمريكية والدولار يحدان من المكاسب مباشر سعر الذهب يصعد مع تعثر ارتفاع الدولار وسط ال",
+   "summary": "هبوط عالمي الآن.. سعر الذهب اليوم الجمعة 18-12-2026 المصري اليوم عيار 21 يواصل التراجع.. والفائدة الأمريكية تربك سوق الذهب اليوم السابع سعر الذهب يصعد مع تعثر ارتفاع الدولار وسط التركيز على مسار الفائدة الشرق بلومبرغ الذهب يتراجع ويتجه لثاني خسارة أسبوعية مباش",
    "image": null
   },
   {
@@ -1015,7 +1222,7 @@
    "source": "جوجل نيوز مصر",
    "category": "مصر",
    "published": 1797555600000,
-   "summary": "الأهلي والرجاء المغربي في الجولة الثالثة بالكونفدرالية.. اعرف موعد المباراة اليوم السابع \"تصرف فردي\".. الرجاء يستنكر تعرض بانون للسب أثناء استقبال البعثة قبل لقاء الأهلي يلاكورة مران الأهلي| الفريق يبدأ الاستعداد لمباراة الرجاء المغربي الموقع الرسمي للنادي الأ",
+   "summary": "الأهلي والرجاء المغربي في الجولة الثالثة بالكونفدرالية.. اعرف موعد المباراة اليوم السابع أزمة قبل قمة الأهلى.. بيان غاضب من الرجاء المغربى بعد واقعة بدر بانون اليوم السابع دفعة معنوية لقمصان.. توفيق محمد يبدأ المشاركة تدريجيًا في تدريبات الأهلي الجماعية يلاكور",
    "image": null
   },
   {
@@ -1037,6 +1244,15 @@
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912072/95/53/1-1912072.jpg"
   },
   {
+   "title": "ريال مدريد وبيلباو يتأهلان لدور الـ16 بكأس ملك إسبانيا - سكاي نيوز عربية",
+   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOVzViT2tETWpZekNqVTQtWU1EbUpGY2duSGVhTnc0WEN2VXdDTjR4akZvdXFZX2tJeHRKdmtNWVlhb3B1dU9SeXRxU0RSekJYNFR2UHFrc21XbXRzWldxVVJKU0VaalNSci1KaWVrcmVfM2lzQnl6OXFCZmdObmJiTVZzOXp2YmdSSVRQTlV0WTNXTUlGaktadWhrR3pXLV9FRldvaG1CYm10ODhNeTFFV1dOV2FPN1AyOEVrOUxtWnU3R1huUDRKbFhIcWhlMm9uN2F1ZTJ6SkpPaVhFTWt1elpQbXpvTThCWi12UUszUVRlRHh0LWt1X0dGMjNCT1NIcm9MdXFlQnlkMHJGWS1XX2syRENEZkU5Z2Z6MXRBeEVSU25Kd2RIc1BDMm1RalFOSnhXVWpDV3A3RHUzdDM0TkVKNXNCMDFhdlJBUFliWW9OTHZQbnJpazRTbEQtUnptUDlZckVBVThJVmZZaC1aUEtpbmhpREFiREZpT0NKTEl2cnlYSlhlS3dVLTlZQ0p3YmlCOUFSd0JJM205WGQ2RmFiTXo2U3FuaUdyRmd3clVpMTNWd0FJanlVSXLSAcIDQVVfeXFMTWs5bEIxSU1McmRqUVdlZUlCSDZ6Q3BUTnRHNU12RmF2a0dLTDhYSi14WjJidWlGVkEyU0NXUWZzc19rU1o1aHgxSUJIeHBWQlBHWkxTY09nWDNCTHpIMEJmQXdSdVVKZ2p6Tng4Vy05VldYQUh6dWFuS2ppY1lfWHJVSkRSYnZpV3ZORW5DdFhIWkJzb25rTWRsTVJJVldVcE5yeGNrRWJMbmhNY093R0dQUmFEZUEtaTZ5M3o3TW9VUHdHYUZ2MXF0cHBiNGI5ZXZsNk5OX0dQQlhGS09aQjBFWHpFWmpBS1c4QkU4d0h5TlNlNHhUS1cwS2JWblJwQVpYRGFkcC1pLWpkVk1ld1oyM08wZTFMdWNJWlZ6RXM0RXFUdVQ2Y3kySGliaXlRalptYmtFUUZ0MVhJdFBvY2FfQlZUNjF4Sl93dGR2b3FLeG0xNWpuM19LMjF3TzhjUk9ycS1wUnVXd0c2UzJJV0FIVFROU3hVSWJIVzdfSEFjb0VtWWFZTDA5NVNRM1MxNFVEQmpWWlRYRmN3LURKNmZ5dXpaX1RjUGU3RlZUekQxejRXV2FfdHpjQWQwU3ZvZTZn?oc=5",
+   "source": "جوجل نيوز رياضة",
+   "category": "رياضة",
+   "published": 1797554520000,
+   "summary": "ريال مدريد وبيلباو يتأهلان لدور الـ16 بكأس ملك إسبانيا سكاي نيوز عربية",
+   "image": null
+  },
+  {
    "title": "برشلونة يجمع رموز السياسة والرياضة في «كامب نو» - الشرق الأوسط",
    "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNQW9UeEdaMTFSTmFWVVpjOXZDbkJncTJ6WTQ3ckRFMFJiS2FadE4yRHgxbk5oaHRvdmFkWFlwSlZBUU5XOFU5anozeVB3NVFFZEo4Qk1XdXJmWER5Qi1SMS1aNVJTeVVkYUxhSUI4Sm9tdUJKdnhLRVNzdjZnTGRVdEFObThQZlBjZkdNV0hIQldDbHViT21pMi1BamFjS2w3UXVjcWNXS3lnYkxhYnJLVnBIY3VkVnlKcFhjamlaMVJ3M2ZEZXJGbmNLdWd2YVZ4dFRsMmJobmZ5UDBkcVdzMWVfUDlqTkRQTzhVODlGZjBTSXQzSzVuLWYyenlLdlNaWEtuOVpNVWExVEFjR285MGN1ZDVkZVI2cGdERjE4WldudzBPUGx4NTluSVB1TkdHanhsTk9nRVBEYng5MHZ2bWNON3Y3UGlCUnhlQ1J4OTIzNGZrQlBfbWJYOHlmUl90aU5UcFRSdm41M0RkcGpRV01ZcEowZll5d1JaQVQxWGNTQjAwWUZmZ3FIUDVXV1lTcm5JZHdIa0FmWkdWaXR5UV94R200S0czdEQxdGpkRDJLU0tSMEY3MTU3aFBMUWtZbzBzQUdOZEVkWjAxREpBaWZuRURxSFNpZkZjUEdOaVVDanJacGk0X1d6emV3TWxYeXppZ3JxVnhOM2x3dU1SM2Y5LWY3UDJsdzZaSFhB?oc=5",
    "source": "جوجل نيوز رياضة",
@@ -1055,15 +1271,6 @@
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912070/95/53/1-1912070.jpg"
   },
   {
-   "title": "«بعيدة عن المشاكل ولا تحب التدخل في شؤون الآخرين».. 4 أبراج مسالمة وتفضل العيش في هدوء",
-   "link": "https://www.almasryalyoum.com/news/details/4441251",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797553805000,
-   "summary": "هناك أشخاص يفضلون الابتعاد عن الخلافات والمشاحنات، ولا يميلون إلى التدخل في شؤون الآخرين أو الدخول في نقاشات لا تخصهم، فهم يبحثون دائمًا عن راحة البال ويؤمنون بأن الحياة تصبح أفضل...",
-   "image": null
-  },
-  {
    "title": "الكونغرس الأمريكي يتجاوز فيتو ترامب بشأن قضية إبستين",
    "link": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
    "source": "بي بي سي عربي",
@@ -1073,75 +1280,12 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "بكام بنزين 92 النهارده؟ أسعار البنزين والسولار اليوم الجمعة 18 ديسمبر 2026",
-   "link": "https://www.almasryalyoum.com/news/details/4441250",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797553324000,
-   "summary": "استقرت أسعار البنزين والسولار في مصر اليوم الجمعة 18 ديسمبر 2026، دون تغيير عن المستويات المقررة في آخر زيادة أقرتها لجنة التسعير التلقائي للمنتجات البترولية، وبدأ تطبيقها اعتبارا...",
-   "image": null
-  },
-  {
-   "title": "«هل هتمطر النهاردة؟» حالة الطقس اليوم الجمعة 18 ديسمبر 2026 ودرجات الحرارة في المحافظات",
-   "link": "https://www.almasryalyoum.com/news/details/4441249",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797553298000,
-   "summary": "تشهد أغلب أنحاء الجمهورية اليوم الجمعة 18 ديسمبر 2026 طقسًا معتدلًا إلى مائل للبرودة خلال ساعات النهار، بينما تنخفض درجات الحرارة ليلًا وفي الصباح الباكر ليسود طقس بارد إلى شديد ال...",
-   "image": null
-  },
-  {
-   "title": "الكيلو بكام دلوقتي؟ سعر الفراخ البيضاء والبيض اليوم الجمعة 18 ديسمبر 2026 في بورصة الدواجن والأسواق",
-   "link": "https://www.almasryalyoum.com/news/details/4441248",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797553266000,
-   "summary": "استقرت أسعار الفراخ البيضاء والدواجن بمختلف أنواعها في الأسواق خلال تعاملات اليوم الجمعة 18 ديسمبر 2026، عند المستويات المسجلة أمس الخميس، إذ بلغ سعر كيلو الفراخ البيضاء 72 جنيها ل...",
-   "image": null
-  },
-  {
    "title": "شجار كلّفه الطرد والإيقاف.. ماكتوميناي يطلب الصفح من جماهير نابولي - الجزيرة نت",
    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTnhQd3lFUGRHeW5NekU3aGZkeTdpZFhSY0ZjOVhrWFFUMlNaN2M4aTlLb2pLVkc1OHpZd3g1am1rSmJydExmU1R5cjN2VkR1ZXdyUXl5WUU5RkZBeWFzMlpzQjJMSHFQQVNLSmZwYnlnVm1yTUVYaHJxcmxNVWFINkhTRmpGQ1pmbDBOcWFGdDE2SE1JQy1Qb2tORHdZckhzSTczNFZWblRVelptZ3AzMG12eERXd21tMnpXYXRzdXhZdmtfUVlGOEdPNUJsYWhVejI0am8yR2ZkRlNfVklNd0RTdmZtSGZZRTNkTmFTNEktc1FmUENncURTc3E5eWNwdFNTQkowRU8xVXRmb1dDcVY5dzBxNHVRMnlNQzVld3dubVlsWnZMemxKNzA4VWV3VDc0YTd3Tnc0dVZGLTdsSUtB?oc=5",
    "source": "جوجل نيوز رياضة",
    "category": "رياضة",
    "published": 1797553200000,
    "summary": "شجار كلّفه الطرد والإيقاف.. ماكتوميناي يطلب الصفح من جماهير نابولي الجزيرة نت",
-   "image": null
-  },
-  {
-   "title": "ريال مدريد وبيلباو يتأهلان لدور الـ16 بكأس ملك إسبانيا - سكاي نيوز عربية",
-   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOVzViT2tETWpZekNqVTQtWU1EbUpGY2duSGVhTnc0WEN2VXdDTjR4akZvdXFZX2tJeHRKdmtNWVlhb3B1dU9SeXRxU0RSekJYNFR2UHFrc21XbXRzWldxVVJKU0VaalNSci1KaWVrcmVfM2lzQnl6OXFCZmdObmJiTVZzOXp2YmdSSVRQTlV0WTNXTUlGaktadWhrR3pXLV9FRldvaG1CYm10ODhNeTFFV1dOV2FPN1AyOEVrOUxtWnU3R1huUDRKbFhIcWhlMm9uN2F1ZTJ6SkpPaVhFTWt1elpQbXpvTThCWi12UUszUVRlRHh0LWt1X0dGMjNCT1NIcm9MdXFlQnlkMHJGWS1XX2syRENEZkU5Z2Z6MXRBeEVSU25Kd2RIc1BDMm1RalFOSnhXVWpDV3A3RHUzdDM0TkVKNXNCMDFhdlJBUFliWW9OTHZQbnJpazRTbEQtUnptUDlZckVBVThJVmZZaC1aUEtpbmhpREFiREZpT0NKTEl2cnlYSlhlS3dVLTlZQ0p3YmlCOUFSd0JJM205WGQ2RmFiTXo2U3FuaUdyRmd3clVpMTNWd0FJanlVSXLSAcIDQVVfeXFMTWs5bEIxSU1McmRqUVdlZUlCSDZ6Q3BUTnRHNU12RmF2a0dLTDhYSi14WjJidWlGVkEyU0NXUWZzc19rU1o1aHgxSUJIeHBWQlBHWkxTY09nWDNCTHpIMEJmQXdSdVVKZ2p6Tng4Vy05VldYQUh6dWFuS2ppY1lfWHJVSkRSYnZpV3ZORW5DdFhIWkJzb25rTWRsTVJJVldVcE5yeGNrRWJMbmhNY093R0dQUmFEZUEtaTZ5M3o3TW9VUHdHYUZ2MXF0cHBiNGI5ZXZsNk5OX0dQQlhGS09aQjBFWHpFWmpBS1c4QkU4d0h5TlNlNHhUS1cwS2JWblJwQVpYRGFkcC1pLWpkVk1ld1oyM08wZTFMdWNJWlZ6RXM0RXFUdVQ2Y3kySGliaXlRalptYmtFUUZ0MVhJdFBvY2FfQlZUNjF4Sl93dGR2b3FLeG0xNWpuM19LMjF3TzhjUk9ycS1wUnVXd0c2UzJJV0FIVFROU3hVSWJIVzdfSEFjb0VtWWFZTDA5NVNRM1MxNFVEQmpWWlRYRmN3LURKNmZ5dXpaX1RjUGU3RlZUekQxejRXV2FfdHpjQWQwU3ZvZTZn?oc=5",
-   "source": "جوجل نيوز رياضة",
-   "category": "رياضة",
-   "published": 1797552930000,
-   "summary": "ريال مدريد وبيلباو يتأهلان لدور الـ16 بكأس ملك إسبانيا سكاي نيوز عربية",
-   "image": null
-  },
-  {
-   "title": "«عايشالك أحلى سنين».. إليسا تتألق في حفل موسم الرياض وسط تفاعل جماهيرى كبير",
-   "link": "https://www.almasryalyoum.com/news/details/4441247",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552784000,
-   "summary": "أحيت الفنانة اللبنانية إليسا حفلًا غنائيًا ضمن فعاليات موسم الرياض، على مسرح أبو بكر سالم فى بوليفارد رياض سيتى، مساء الخميس 17 ديسمبر، وسط تفاعل كبير من الجمهور.ونشرت شركة «بنش ما...",
-   "image": null
-  },
-  {
-   "title": "«سجني 11 سنة كان رحمة من ربنا».. تصريحات ماجدة الخطيب تعود للمشهد بعد رحيلها",
-   "link": "https://www.almasryalyoum.com/news/details/4441246",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552771000,
-   "summary": "عادت تصريحات الفنانة الراحلة ماجدة الخطيب عن سنوات سجنها، وتأثيرها على حياتها الفنية والإنسانية، إلى الواجهة، بالتزامن مع حلول الذكرى العشرين لرحيلها، التي وافقت 16 ديسمبر الماضي،...",
-   "image": null
-  },
-  {
-   "title": "مصرع شخصين وإصابة 12 في تصادم سيارتين على طريق مصر الإسماعيلية الصحراوي",
-   "link": "https://www.almasryalyoum.com/news/details/4441245",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552739000,
-   "summary": "لقي شخصان مصرعهما، وأصيب 12 آخرون، في حادث تصادم بين سيارة ملاكي وأخرى سوزوكي على طريق مصر الإسماعيلية الصحراوي، ما أسفر عن انقلاب السيارة السوزوكي، وسط حالة من الاستنفار للتعامل م...",
    "image": null
   },
   {
@@ -1154,42 +1298,6 @@
    "image": null
   },
   {
-   "title": "3 دقائق صمت عام و21 طلقة مدفع في أنحاء كوريا الشمالية في الذكرى 15 لوفاة والد كيم جونج أون",
-   "link": "https://www.almasryalyoum.com/news/details/4441244",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552644000,
-   "summary": "أقيمت في كوريا الشمالية مراسم تأبين وطنية مهيبة في الذكرى الـ 15 لرحيل الزعيم كيم جونج إيل، والد الزعيم الحالي كيم جونج أون، وذلك في ساحة قصر كومسوسان للشمس، وخلال الذكرى تم تنكيس...",
-   "image": null
-  },
-  {
-   "title": "البطاطس في الإير فراير بتطلع طرية؟ 6 أخطاء تمنعها من القرمشة مثل المطاعم",
-   "link": "https://www.almasryalyoum.com/news/details/4441243",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552606000,
-   "summary": "أصبحت القلاية الهوائية «الإير فراير» من الأجهزة الأساسية في كثير من المطابخ، خاصة لمن يرغبون في تحضير البطاطس بكمية قليلة من الزيت بدلًا من قليها بالطريقة التقليدية، لكن رغم سهولة...",
-   "image": null
-  },
-  {
-   "title": "ملوك الكتمان والأسرار.. 3 أبراج يمكنك أن تأتمنها على أدق تفاصيل حياتك دون قلق",
-   "link": "https://www.almasryalyoum.com/news/details/4441242",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552477000,
-   "summary": "يمثل البحث عن شخص موثوق يمكن البوح له بالأسرار دون خوف من إفشائها أو استغلالها أمرًا بالغ الصعوبة؛ فبعض الأشخاص يجدون صعوبة في كتمان الحديث، بينما يمتلك آخرون طبيعة وفية تجعلهم يحف...",
-   "image": null
-  },
-  {
-   "title": "تكريم كاملة أبو ذكري وعمر خيرت وطارق التلمساني في افتتاح مهرجان القاهرة للفيلم القصير",
-   "link": "https://www.almasryalyoum.com/news/details/4441241",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552465000,
-   "summary": "افتتح مهرجان القاهرة الدولي للفيلم القصير فعاليات دورته الثامنة، وسط حضور لافت لنخبة من الفنانين وصناع السينما، وشهد حفل الافتتاح تكريم عدد من الرموز الفنية، هم المخرجة كاملة أبو ذ...",
-   "image": null
-  },
-  {
    "title": "كوبا تعزز استعداداتها العسكرية تحسبا لهجمات أميركية محتملة",
    "link": "https://www.skynewsarabia.com/world/1912067-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9",
    "source": "سكاي نيوز عربية",
@@ -1197,33 +1305,6 @@
    "published": 1797552423000,
    "summary": "قالت كوبا، الخميس، إنها حدثت خططها الدفاعية وكثفت استعداداتها العسكرية، في ظل تصاعد التوترات مع الولايات المتحدة، مشيرة إلى أنها تستعد لاحتمال التعرض لضربات جوية أو هجمات أخرى.",
    "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912066/95/53/1-1912066.jpg"
-  },
-  {
-   "title": "يعطون بلا حدود ثم ينسحبون فجأة.. 4 أبراج إذا نفد صبرها لا تعود مهما حدث",
-   "link": "https://www.almasryalyoum.com/news/details/4441240",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552164000,
-   "summary": "لا يأتي رحيلهم من فراغ، بل يسبقه رصيد طويل من المحاولات الصامتة والأمل في أن تتغير الأمور إلى الأفضل؛ فبعض الأشخاص يمنحون شريكهم الفرص تلو الأخرى بدافع الحب والرغبة في الحفاظ على ا...",
-   "image": null
-  },
-  {
-   "title": "يوم الجمعة.. 7 سنن وآداب احرص عليها للفوز بفضل هذا اليوم",
-   "link": "https://www.almasryalyoum.com/news/details/4441239",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552156000,
-   "summary": "يوم الجمعة من أفضل أيام الأسبوع، وله مكانة عظيمة في الإسلام، إذ اختصه الله بفضائل عديدة، وحثت السنة النبوية على اغتنام ساعاته بالطاعات والعبادات، ومن بينها الاغتسال والتطيب والتبكي...",
-   "image": null
-  },
-  {
-   "title": "الزيت بيفور وبيتناثر أثناء القلي؟ 4 أخطاء شائعة تجنبيها لحماية مطبخك من الفوضى والحروق",
-   "link": "https://www.almasryalyoum.com/news/details/4441238",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797552002000,
-   "summary": "قد تواجه ربات البيوت مشكلة فوران الزيت أثناء قلي البطاطس أو الدجاج أو غيرهما من الأطعمة، وهي مشكلة لا تؤثر فقط على نظافة البوتاجاز والمطبخ، بل قد تتسبب أيضًا في تناثر الزيت الساخن...",
-   "image": null
   },
   {
    "title": "موعد مباراة الأهلي المصري والرجاء المغربي في الكونفدرالية الأفريقية والقنوات الناقلة - الجزيرة نت",
@@ -1244,15 +1325,6 @@
    "image": null
   },
   {
-   "title": "ميدو يكشف أسباب رحيله عن الزمالك: جون إدوارد قال «يا أنا يا شيكابالا»",
-   "link": "https://www.almasryalyoum.com/news/details/4441237",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797551379000,
-   "summary": "كشف أحمد حسام ميدو، نجم الزمالك السابق، عن كواليس خلافه مع جون إدوارد، المدير الرياضي للنادي، والذي انتهى باستقالته من لجنة التخطيط، مؤكدًا أن الأزمة وصلت إلى مطالبة إدوارد برحيل م...",
-   "image": null
-  },
-  {
    "title": "أميركا تخطط لعملية خاطفة في كوبا.. كواليس المناقشات السرية - العربية",
    "link": "https://news.google.com/rss/articles/CBMijARBVV95cUxNQ0lfM01FNlQ1aW42ZEp4NzQ5RnNKai1XZHVRMHd4bHZIdUFQX2JnVjNyT2FHMzVtTnNtdnhtaHJTRkZ4eE1BLW1BQVJFYWNhUnQ4YkpXSWkxZV85TmxqcDRvc2l3andCMi1lQk9jQk81b3pXWGV0ZFhJSDJQejFQUld5SUZIZGhTSVBRc3prZ25scDNlT3paU050VV9oei1TWWVkWm1ibjQySmlLdE9wNERRSzFibzJObG1DMk5nYmtVUmFsSlQ3S0hONU5JU1Q4YmlqMDk3dGp3RWRyMUp1OXpKeXdHZWpEakNPcGlZcVQxb3Ixb29LcXMtMjRfOTRBSmx0aWQtTzY1MmhOckQ0N3U4b05vT0JxVm0yaU9UbE1TbEZBZHlSMVM3ZDZKdjhmaEhIUFltT1libEdPOExxRmJQRTJFejYteDZ1emw0VUI4UzIzbWJMZUtxejVWaHpXT1RReE85UEYyUmFabXhYVTdmSTZaODhwRmh2LUFqR2VOVVBQdVlyOXBacnVscl82UUdwTF9HdERyeGswRzYzaDg2RlJ0dnUxTzhrRnNWOXVZUE5ua0xXd3pVV3RSZC1pbGVJVEhEWUdwV3ZrcE1uZnJwLWx6clJVWWs0MFpyYi1xa1pWWWNqWC1NMXlBalNMTHBOSnZDd1N0UFpHYWZURUZnUWhWemd6VlFlX9IBkgRBVV95cUxQTnpOZ0hUajBvckp5eFhYVFhId2w4V3MtR1I4dnE4Y3U4TWFXV0R4SkJWc0V0QUd5NE0wbU5hNi1wYWFYT2xQeWw2U3FQMk1jVVU5MFRQd3gxWUJKaEJLUVozYWg2eVZtLWFfWDlqS2x5YzhOQ2QxeHdiQlBZREhoZTN3bUdENW9GREpBTV9FdkFMTVZIZUdHTXFydEFZNzdrOXpLTDg5aWJUVjlrYjRWNEpkOURsZHg4YldoM0ZtTHQ5ekNfbGphZG9LM0RjS1RGYmhxaXVBa3hxeEl0cjI2S290RVFWeFU5SjVaTXRYSDZiT1drTzJBNEUtY3piZk1MMkRUNy1MQVc0SEN6b01HUzZSWEstSERRUzlKRXRhbzNlbHdpOFkybDZSbFg5a2Q5RFEwLV9pMzFtbjhQTmhNQXBBN1VGajZnTkxzcnFTWHRDTGN5MlpjWE1yQVJNNEU2eVF2MDRWZEdqSFRnRzB2ZnQ2SmpRajd3a3NWWjNwR3JJRkNXWnBTNnhRU0I0ZmRQSmxOZG4ycTBwR0VqaTY2NEtZM09oMk5CMTYwbENCWnhVMFJNeFVYeUxLRW5KV2YyOThSM25WLWhqdlJUOGNSRS1OSUJJR0c4eTJGck0tSDlCODJOU3E4ejk3Z0pUTkFoenFzWmo1REZkU3dXZU9zM08yN09oNVFWbjZQZC1Cci1sUQ?oc=5",
    "source": "جوجل نيوز مصر",
@@ -1267,7 +1339,7 @@
    "source": "جوجل نيوز مصر",
    "category": "مصر",
    "published": 1797550992000,
-   "summary": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة BBC مصر تدرب \"شرطة غزة\".. باتفاق مع مجلس السلام العربية القاهرة تستضيف توقيع مذكرة لتدريب الشرطة الفلسطينية في غزة سكاي نيوز عربية ميلادينوف يشيد بدور مصر وخبراتها في التدريب الشرطي لدع",
+   "summary": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة BBC مصر تدرب \"شرطة غزة\".. باتفاق مع مجلس السلام العربية القاهرة تستضيف توقيع مذكرة لتدريب الشرطة الفلسطينية في غزة سكاي نيوز عربية الخارجية الفلسطينية تدعو إلى الإسراع في تنفيذ المرحلة ",
    "image": null
   },
   {
@@ -1277,78 +1349,6 @@
    "category": "رياضة",
    "published": 1797550924000,
    "summary": "بمساهمة بن رمضان وبونجاح.. الشمال القطري يتوج بدرع التحدي على حساب شباب الأهلي الإماراتي الجزيرة نت",
-   "image": null
-  },
-  {
-   "title": "البيض الأومليت بيطلع مكتوم؟ حركة بسيطة تمنحه قوامًا هشًا ومنتفخًا دون دقيق",
-   "link": "https://www.almasryalyoum.com/news/details/4441236",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797550203000,
-   "summary": "يعد البيض الأومليت من الوجبات السريعة التي يفضلها كثيرون على الإفطار أو العشاء، لكن تحضيره بقوام هش وخفيف قد لا يكون سهلًا في كل مرة، إذ يمكن أن يخرج متماسكًا أكثر من اللازم أو جاف...",
-   "image": null
-  },
-  {
-   "title": "سعر الذهب فى مصر اليوم الجمعة 18 ديسمبر بعد تثبيت أسعار الفائدة - اليوم السابع",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNNzQ5eENWdFVPVllnYklRWVJKNGNhc3dYenk3bV9DbU5OazRuYXdhQ2FLbk51dmc3SnZkYXFGaUVKMGh1eFllMW1Ba082Yk9MQ3FaakxZZkhaVnJZWlkwc3ptQVM5UEFYSndlRmRYTG1DOFBmLU1Uc2ZQajV0MjNVTDZZOGtqQ1NRSnRuOWR6SFZaVnUtY1B6NXFmMWFCMHpENTFUYVEtQTFYWWlvYUZCZUtQQWxILWRJYUZyT2FHTllMY1ZwSDBSSi1oVWRFM3F3V2ZOcVdVdDZPbC1IQjFCR1ZIcnZDcXF4VlhBclYzM1ZfSF82azl5c3ZOMUgwak5ma3AtNzNjeHg1TEYwMDVTWGQ1WGM2UUVodXl2VjBvczloeHdBMUxvNGhyaU5rQmxSNHJ3UnBkNEdzUG9MWG1DOHhySjNQbHA1SklpU2o1WmdRNGIzaEdyMG5ueUNvOUFpUWY0S2loZEtzLVNIQjB2U2ozRUk1aWVTN0lxSFpLYVNHSm8yOFVHSDNIeFRxN3ZMQlF1Ui1LV3VQQdIBlANBVV95cUxNak9YTk1JUUtLRnhvb1Vlc0dJM3Fuanl6bC1RdV9naldieHlNOHM4a3ZNS19VYkRaVDNGZFd3Mm52eEdjeS1MZVdHOXRTcE80bjc5RlVCSXFIeE4xZFhRbVZiOU5vUHYxalB3RU9jam5kRlpzRHlxbFRrMG9Sb3ZUTmRobnRnNlZCdDNFaVVNVmJRZXNTS3N2cVgwUFV6bXFCWFo2cTRTczZseld0ZWRGaENFTlRsQ2wyOG1kdmsyYXE5S0tTR2JXZkEwVWNWd1R0b1k4OVVydFItZmZCSDBOSUhLTzFaNHJQQ2E2XzBDUV9NaW1PNXJnNW9mR1EtcWRxTTREek1QdHVVTWIxaEdQS3ZkNzU4RTRGaDhESW1jOFZzTHZzTGZVYmJJaVR1MExwaDh2cTFmOXlNLVVUXzhWc2Nqd2lieEVxOFB6eC1DcVJJMi04aGxuclBSUW1hU1dhNE1pTjFYYWRwWnB6SHViY0R3VC0ybVpnX1FfNXdldTBhSGxQbEtucTl4MHlUVDh2LURBag?oc=5",
-   "source": "جوجل نيوز مصر",
-   "category": "مصر",
-   "published": 1797550200000,
-   "summary": "سعر الذهب فى مصر اليوم الجمعة 18 ديسمبر بعد تثبيت أسعار الفائدة اليوم السابع تعرف على سعر الذهب فى مصر بعد قرار البنك المركزى الأخير اليوم السابع عيار 21 الآن بعد الارتفاع الجديد.. سعر الذهب اليوم الجمعة 18 ديسمبر 2026 بالصاغة المصري اليوم سعر الذهب اليوم الجم",
-   "image": null
-  },
-  {
-   "title": "«إن بي إيه» تطلق تعاوناً مع قطر لاستضافة مباريات تمهيدية سنوية في الدوحة - الشرق الأوسط",
-   "link": "https://news.google.com/rss/articles/CBMitAVBVV95cUxPRmZYdE5WUWloa053RWpTV2N4eTRSZG0yZGtLcG9WLVBibFA5NXhrSV9YLWJOLTd4NGhNSnNhVURhQXRzUFBDVjlrYjNiVkRmNjNSR2lDbE9tSkVKWmxiR1Z0VnBJUVA5R1hNek8xVGRMRVgxVnJjSVJZQTVsSEtndXR2WVVQMGJVeEwzaW5kdjVUS2JTbzJac3g3azFrTmh5S0liRF8yTDQ2STNOMU42SFdsS2xjemxPdEJ6cDhBdE1jRE1ZM2VNdnJOYnEySUp6NWozODVQNHVva0RoWVlYc2V0R1h1bnFqMlltRWpVWDhHeUUzQ0pwZHFQZ3UxVGpoQjEwb2g5Q2tndm5jM09faHdVc3M4ZE5sWXlGc05rSTREU2FTZzVBUWY0clozTTAtNHMyUlI1VHNaY0IwajByQ2ZDbzBUcFNFaTFSdmpTZ2dMUTlIRlhsaXJ5TG1WRjgwOGNyWFEyTHBUWXNjQ3pDa1BGREZvY2VLcDc2SVk4dUFOQ04zUjRWUkhzRlFheGZPWXgwWUZpcU9ZaVl3dXVkQVRhYXpWT3E1QVhlOTVYR3phbmJyeXNfWGRlNVpyOGhha2tUZER1amxVb3djWXkyY1d0NkxUck5MUWtyQ0IzRUZHSTlyeWQ2WktCUnJwQ2VRMGVXZ005c1VFNXgyZGZ3cElDU0s1WS1aMzJkb2RubjFFcXRfQnYwaFAxUHhydmFiTFVETUliUkUwZTlOekdVOTBRYjVFSkU4VjJaOFR4R2w4OXphcWpxeXVKREo1N25URFJHNEF1dnRnMkx2VW9UcDAyM2U3d04ybXNTVkQ2RFlldGhQcXQwQXA5cWVHdWZEXzRiZFNhMFE1dWdUdFBfTUtnaUxIRnhqWUU2clJhMWg1NkdEOTJYeHhuOE9UQlBaWExGQg?oc=5",
-   "source": "جوجل نيوز رياضة",
-   "category": "رياضة",
-   "published": 1797550188000,
-   "summary": "«إن بي إيه» تطلق تعاوناً مع قطر لاستضافة مباريات تمهيدية سنوية في الدوحة الشرق الأوسط",
-   "image": null
-  },
-  {
-   "title": "سعر أنبوبة البوتاجاز للمنازل اليوم الجمعة بعد قرار لجنة التسعير",
-   "link": "https://www.almasryalyoum.com/news/details/4441235",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797550055000,
-   "summary": "سجلت أسعار أسطوانات ارتفاعًا خلال الفترة الماضية، بعد قرار لجنة التسعير التلقائي للمنتجات البترولية بتحريك أسعار الوقود، مع استمرار ارتفاع أسعار النفط عالميًا وتجاوز خام برنت حاجز...",
-   "image": null
-  },
-  {
-   "title": "ليلى طاهر تكشف تفاصيل علاقتها بعزة لبيب: اتحولت من بنتي على الشاشة لبنتي في الحقيقة",
-   "link": "https://www.almasryalyoum.com/news/details/4441234",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797549863000,
-   "summary": "تحدثت الفنانة القديرة ليلى طاهر عن علاقتها بالفنانة عزة لبيب، كاشفة كيف انتقلت علاقتهما من التعاون الفني وتجسيد دور الأم وابنتها على الشاشة إلى علاقة عائلية بعدما أصبحت عزة لبيب زو...",
-   "image": null
-  },
-  {
-   "title": "الرقائق الذكية.. \"عقول صغيرة\" تتحكم في كرة القدم - الجزيرة نت",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVjkwNWtzeDBEMG9SZmRwOFFKa19hQXdOc1hNLURYT1FlTG44TE55dGxUM3RnM0QzTXdVSUtTcVY2ek5QZG0wYWZBYWFHY29qbVJaLXlnNG9GMWJJckwxaG01OTN4RlBJWFhlQ3dDa1NWZC1xMVJpbWcwVS1ZMXF3U3FzQThGZFZQLVJLc2JyVHVlSUk1c1pmd3Z6eHBoaDkyU0Q4UldlaFNHbFdjcktoUnVUeXdKYjFGUGlZNTVtclY0M3NtbzJncEpiTUx5d1MwYl9VUnNRbEctQ3FRaE4wTnFqX0NQS2dxSVhyQW5fNzQ1bjJydURhUnA5djM0WTlmcnJ5WHh3NXRzeWRHc2VNUTl4UnRDNW02M0dWb1NGUkpJNGNkYkk4NWc3M1E3NTQ4a3pBUk8xWkg0Q0lza21RZ0FjUHg?oc=5",
-   "source": "جوجل نيوز رياضة",
-   "category": "رياضة",
-   "published": 1797549697000,
-   "summary": "الرقائق الذكية.. \"عقول صغيرة\" تتحكم في كرة القدم الجزيرة نت",
-   "image": null
-  },
-  {
-   "title": "مبعوث ترامب يشكر مصر و300 ألف فلسطيني في طابور شرطة غزة.. ما القصة؟",
-   "link": "https://www.almasryalyoum.com/news/details/4441233",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797549666000,
-   "summary": "أعلن جاريد كوشنر، مبعوث الرئيس الأمريكي دونالد ترامب، أن نحو 300 ألف فلسطيني تقدموا بطلبات للالتحاق بجهاز الشرطة المدنية الجديد المزمع تشكيله في قطاع غزة، في إقبال وصفه بأنه يعكس ر...",
-   "image": null
-  },
-  {
-   "title": "مصرع عميد كلية البنات الإسلامية بأسيوط الأسبق في حادث.. والأزهر تنعاه رسميًا",
-   "link": "https://www.almasryalyoum.com/news/details/4441232",
-   "source": "المصري اليوم",
-   "category": "مصر",
-   "published": 1797549282000,
-   "summary": "تشهد جامعة الأزهر بأسيوط حالة من الحزن إثر إعلان خبر مصرع الدكتور محمد أحمد أبو نبوت، العميد الأسبق لكلية البنات الإسلامية بأسيوط في حادث أليم.ونعت جامعة الأزهر بأسيوط، وفاة الدكتو...",
    "image": null
   }
  ],
